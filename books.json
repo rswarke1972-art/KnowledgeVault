@@ -26,5 +26,33 @@
     ],
     "bestFor": "Hindi readers seeking an authentic, accessible Gita Press edition covering Puranic stories, sacred tirthas (especially Puri & Godavari), and foundational Hindu ethics.",
     "skipIf": "You need an English translation or word-for-word Sanskrit shlokas—this concise Gita Press edition presents a flowing Hindi narrative summary rather than full Sanskrit verse-by-verse commentary."
+  },
+  {
+    "id": "vishnu-purana-gita-press",
+    "title": "Shri Vishnu Purana (Hindi Anuwad Sahit)",
+    "author": "Sage Parashara (Tr. Shri Munilal Gupta, Gita Press)",
+    "year": 1934,
+    "cover": "https://archive.org/services/img/vishnu-puran-gita-press",
+    "coverColor": "#8c4a1c",
+    "category": "Scripture",
+    "difficulty": "Intermediate",
+    "style": "Classical Purana (Sanskrit + Hindi)",
+    "readingTime": "16–20 hours",
+    "pages": 549,
+    "publicDomain": false,
+    "tags": ["puranas", "hindu-scripture", "gita-press", "vishnu", "prahlada", "dhruva", "krishna-lila", "advaita", "cosmology", "hindi", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Shri+Vishnu+Puran+Code+0048+Gita+Press+Gorakhpur",
+    "coreThesis": "Narrated by Sage Parashara across six Amshas, the Vishnu Purana unites devotional narratives (Dhruva, Prahlada, and Sri Krishna) with Advaita philosophy, Vedic history, cosmic geography, and householder dharma.",
+    "questions": [
+      "Which Purana should I read first to understand Puranic cosmology and pilgrimage traditions?",
+      "Where can I read the complete stories of Dhruva, Prahlada, Jadabharata, and Sri Krishna together?"
+    ],
+    "keyIdeas": [
+      "Six-Amsha Structure: Progresses systematically from creation, Samudra Manthan, Dhruva, and Prahlada (Amsha 1) through cosmic geography and Jadabharata's Advaita teachings (Amsha 2).",
+      "Vedas, Ethics & Royal Lineages: Details the division of the four Vedas, Yama-Gita, householder conduct (Amsha 3), and the complete Solar and Lunar dynasties (Amsha 4).",
+      "Sri Krishna & Brahma-Yoga: Dedicates Amsha 5 to Sri Krishna's complete life from Mathura to Dwarka, and closes in Amsha 6 with Kaliyuga dharma, pralaya, and Brahma-Yoga."
+    ],
+    "bestFor": "Readers who want one of the most structured, philosophical, and devotional Mahapuranas in Shri Munilal Gupta's classic Gita Press Hindi translation.",
+    "skipIf": "You are looking for an English translation (check H.H. Wilson or Bibek Debroy instead) or a quick 2-hour overview."
   }
 ]
