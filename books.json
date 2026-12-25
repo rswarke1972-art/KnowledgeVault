@@ -82,5 +82,33 @@
     ],
     "bestFor": "Devotees and Hindi readers who want the full, unabridged Gita Press edition (Code 2223) with original Sanskrit verses rather than a condensed summary.",
     "skipIf": "You only want Volume 2 (Shatarudra, Kotirudra, Uma, Kailasa & Vayaviya Samhitas—that is Code 2224) or want a short one-volume overview (look for Code 789 Sankshipt Shiv Puran instead)."
+  },
+  {
+    "id": "shiv-mahapurana-dwitiya-khand-gita-press",
+    "title": "Shri Shiva Mahapurana: Dwitiya Khand (Uttarardh)",
+    "author": "Sage Vedavyasa (Gita Press, Gorakhpur — Code 2224)",
+    "year": 2000,
+    "cover": "covers/shiv-mahapurana-dwitiya-khand.jpg",
+    "coverColor": "#28364a",
+    "category": "Scripture",
+    "difficulty": "Intermediate",
+    "style": "Classical Purana (Sanskrit + Hindi)",
+    "readingTime": "18–22 hours",
+    "pages": 626,
+    "publicDomain": false,
+    "tags": ["puranas", "hindu-scripture", "gita-press", "shiva", "jyotirlinga", "kotirudra-samhita", "kailasa-samhita", "moksha", "hindi", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Shiv+Mahapuran+Code+2224+Gita+Press+Gorakhpur",
+    "coreThesis": "The concluding half (Uttarardh) of the unabridged Gita Press Shiva Mahapurana, moving from Shiva's avatars and the sacred origins of the 12 Jyotirlingas into deep Advaita, Pasupata Yoga, and Moksha philosophy.",
+    "questions": [
+      "Where can I read the authentic Puranic stories of all 12 Jyotirlingas?",
+      "Which Purana explores Kailasa Samhita, Pasupata Yoga, and Shiva-tattva philosophy?"
+    ],
+    "keyIdeas": [
+      "Shatarudra & Kotirudra Samhitas: Details Shiva's manifestations and avatars, followed by the origin stories, sacred geography, and worship of the 12 Jyotirlingas and the Mahamrityunjaya mantra.",
+      "Uma & Kailasa Samhitas: Explores the glory of Goddess Uma, charitable ethics, inner worship, Mount Kailash, and Self-knowledge (Atma-jnana) leading to liberation.",
+      "Vayaviya Samhita (Purva & Uttara Bhaga): Closes the Mahapurana with profound philosophical discourses on creation, dissolution, Pasupata Yoga, and the union of Jivatma with Paramatma."
+    ],
+    "bestFor": "Readers completing the full two-volume Gita Press Shiva Mahapurana set, or anyone specifically seeking the 12 Jyotirlinga narratives and Kailasa/Vayaviya Samhita philosophy.",
+    "skipIf": "You haven't read Volume 1 (Code 2223) yet and want the foundational Sati, Parvati, and Rudra Samhita narratives first."
   }
 ]
