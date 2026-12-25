@@ -396,6 +396,11 @@ function renderBooks() {
 
   resultsCount.textContent = `Showing ${filtered.length} of ${allBooks.length} curated books` + (activeTag ? ` (tag: #${activeTag})` : "");
 
+  if (allBooks.length === 0) {
+    booksGrid.innerHTML = `<p class="muted">The vault is empty and ready for your first curated book!</p>`;
+    return;
+  }
+
   if (filtered.length === 0) {
     booksGrid.innerHTML = `<p class="muted">No books match those filters. Click "Reset" to view the full vault.</p>`;
     return;
