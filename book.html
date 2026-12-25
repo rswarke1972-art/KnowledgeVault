@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Details — KnowledgeVault</title>
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0d1117">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-mode">
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand brand-link">
+        <span class="brand-mark">KV</span>
+        <div>
+          <h1>KnowledgeVault</h1>
+          <p class="tagline">Help people find the right book before they buy it.</p>
+        </div>
+      </a>
+      <div class="header-actions">
+        <a href="index.html" class="btn-outline" style="text-decoration:none;">&larr; All Books</a>
+        <div id="authHeaderSlot" class="auth-header-slot">
+          <button id="openAuthBtn" class="btn-gold-sm">Sign Up / Log In</button>
+        </div>
+        <button id="themeToggle" class="icon-btn" title="Toggle Light/Dark Mode">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container book-page-main">
+    <div id="bookPageContent">
+      <p class="muted" style="padding:40px 0;">Loading book analysis...</p>
+    </div>
+  </main>
+
+  <!-- OPTIONAL SIGN UP / LOG IN MODAL -->
+  <div id="authModal" class="modal" style="display: none;">
+    <div class="modal-card modal-auth">
+      <button class="modal-close" id="closeAuthModal">&times;</button>
+      <div class="auth-tabs">
+        <button id="authTabSignup" class="auth-tab active">Sign Up</button>
+        <button id="authTabLogin" class="auth-tab">Log In</button>
+      </div>
+      <form id="authForm" class="auth-form">
+        <h3 id="authTitle">Create Reader Account</h3>
+        <p class="muted" style="margin-bottom:14px;">Rate books, share honest reviews, and help others decide before they buy.</p>
+        <div id="authNameWrap">
+          <label for="authName">Your Name</label>
+          <input type="text" id="authName" placeholder="e.g. Aarav, Zhuliya, Sahil">
+        </div>
+        <label for="authEmail">Email</label>
+        <input type="email" id="authEmail" placeholder="you@example.com" required>
+        <label for="authPassword">Password</label>
+        <input type="password" id="authPassword" placeholder="At least 6 characters" required>
+        <p id="authError" class="auth-error" style="display:none;"></p>
+        <button type="submit" class="btn-gold" style="width:100%; margin-top:10px;" id="authSubmitBtn">Create Account</button>
+      </form>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>KnowledgeVault</strong> — Independent book analyses, reader reviews &amp; comparisons. Affiliate links are disclosed.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script src="book.js"></script>
+</body>
+</html>

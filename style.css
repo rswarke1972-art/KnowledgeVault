@@ -531,3 +531,81 @@ body {
 .compare-table th { background: var(--surface-2); color: var(--gold); width: 18%; }
 
 .site-footer { margin-top: 42px; border-top: 1px solid var(--border); padding: 18px 0; color: var(--muted); font-size: 0.83rem; text-align: center; }
+
+/* DEDICATED BOOK DETAIL PAGE (book.html) */
+.brand-link { text-decoration: none; color: inherit; }
+.card-title-link { text-decoration: none; color: inherit; }
+.card-title-link:hover { color: var(--gold); }
+.card-actions a.btn-analyze { flex: 1; padding: 8px 10px; border-radius: 8px; font-size: 0.82rem; font-weight: 600; display: inline-block; }
+
+.book-page-main { padding-top: 24px; }
+.breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-bottom: 22px;
+}
+.breadcrumb a { color: var(--gold); text-decoration: none; font-weight: 600; }
+.breadcrumb a:hover { text-decoration: underline; }
+
+.book-hero-layout {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 28px;
+  align-items: start;
+}
+@media (max-width: 760px) {
+  .book-hero-layout { grid-template-columns: 1fr; }
+  .cover-box-lg { max-width: 220px; margin: 0 auto; }
+}
+
+.cover-box-lg {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+}
+.cover-box-lg img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.cover-fallback-lg { padding: 18px; }
+.cover-fallback-lg .cf-cat { font-size: 0.72rem; }
+.cover-fallback-lg .cf-title { font-size: 1.25rem; }
+
+.quick-stats {
+  margin-top: 14px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 0.84rem;
+}
+.quick-stats div { display: flex; justify-content: space-between; gap: 10px; }
+.quick-stats span { color: var(--muted); }
+
+.book-page-title {
+  font-family: Georgia, serif;
+  font-weight: normal;
+  font-size: clamp(1.6rem, 3vw, 2.25rem);
+  line-height: 1.2;
+  margin-bottom: 6px;
+}
+.book-page-author { font-size: 0.98rem; color: var(--muted); }
+
+.buy-cta-card {
+  background: var(--surface);
+  border: 1px solid var(--gold);
+  border-radius: 12px;
+  padding: 16px 18px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  margin-top: 6px;
+}

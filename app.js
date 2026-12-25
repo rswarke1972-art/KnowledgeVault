@@ -29,7 +29,16 @@ document.addEventListener("DOMContentLoaded", async () => {
   initTheme();
   await loadSession();
   setupListeners();
+  const params = new URLSearchParams(window.location.search);
+  const tagParam = params.get("tag");
+  if (tagParam) activeTag = tagParam;
   await loadBooks();
+  if (activeTag) {
+    tagCloud.querySelectorAll(".tag-chip").forEach((c) => {
+      c.classList.toggle("active", c.dataset.tag === activeTag);
+    });
+    renderBooks();
+  }
 });
 
 function initTheme() {
@@ -409,12 +418,13 @@ function renderBooks() {
         .map((t) => `<span class="mini-tag" onclick="selectTag('${escapeHtml(t)}')">#${escapeHtml(t)}</span>`)
         .join("");
 
+      const bookUrl = `book.html?id=${encodeURIComponent(book.id)}`;
       return `
         <article class="book-card">
           <div class="card-top">
-            <div class="cover-box">${coverHtml}</div>
+            <a href="${bookUrl}" class="cover-box" style="text-decoration:none;">${coverHtml}</a>
             <div class="card-meta">
-              <h4>${escapeHtml(book.title)}</h4>
+              <h4><a href="${bookUrl}" class="card-title-link">${escapeHtml(book.title)}</a></h4>
               <p class="card-author">${escapeHtml(book.author)} &bull; ${escapeHtml(book.readingTime)}</p>
               <div class="card-rating-line">${ratingText}</div>
               <div class="badges">
@@ -426,7 +436,7 @@ function renderBooks() {
           <p class="card-thesis">${escapeHtml(book.coreThesis)}</p>
           <div class="card-tags">${tagsHtml}</div>
           <div class="card-actions">
-            <button class="btn-analyze" onclick="openBookModal('${escapeHtml(book.id)}')">Before You Buy</button>
+            <a class="btn-analyze" style="text-decoration:none; text-align:center;" href="${bookUrl}">Before You Buy</a>
             <button class="btn-compare ${isSelected ? "selected" : ""}" onclick="toggleCompare('${escapeHtml(book.id)}')">
               ${isSelected ? "✓ Selected" : "+ Compare"}
             </button>
