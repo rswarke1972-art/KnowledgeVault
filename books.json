@@ -110,5 +110,33 @@
     ],
     "bestFor": "Readers completing the full two-volume Gita Press Shiva Mahapurana set, or anyone specifically seeking the 12 Jyotirlinga narratives and Kailasa/Vayaviya Samhita philosophy.",
     "skipIf": "You haven't read Volume 1 (Code 2223) yet and want the foundational Sati, Parvati, and Rudra Samhita narratives first."
+  },
+  {
+    "id": "brahmanda-purana-dwitiya-khand",
+    "title": "Brahmanda Purana (Dwitiya Khand)",
+    "author": "Sage Vedavyasa (Hindi Edition)",
+    "year": 2005,
+    "cover": "https://archive.org/services/img/HindiBookBrahamandPuranII",
+    "coverColor": "#5c2740",
+    "category": "Scripture",
+    "difficulty": "Intermediate",
+    "style": "Classical Purana (Hindi)",
+    "readingTime": "14–18 hours",
+    "pages": 480,
+    "publicDomain": false,
+    "tags": ["puranas", "hindu-scripture", "brahmanda-purana", "lalitopakhyana", "lalita-sahasranama", "shaktism", "parashurama", "pralaya", "hindi", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Brahmanda+Purana+Hindi+Part+2",
+    "coreThesis": "The concluding half (Dwitiya Khand) of the Brahmanda Mahapurana, uniting the Parashurama chronicles and cosmic dissolution (Upasamhara Pada) with the revered Lalitopakhyana—the dialogue of Agastya and Hayagriva revealing the Sri Chakra, Lalita Sahasranama, and Lalita Trishati.",
+    "questions": [
+      "Where do the Lalita Sahasranama and Lalita Trishati originate in Hindu scripture?",
+      "Which Purana contains the complete Lalitopakhyana and Parashurama's later chronicles?"
+    ],
+    "keyIdeas": [
+      "Upodghata & Parashurama Narratives: Traces ancient royal and sage lineages alongside the extensive story of Parashurama, his conflict with Kartavirya Arjuna, and his path toward peace.",
+      "Lalitopakhyana (Agastya–Hayagriva Dialogue): Details the manifestation of Goddess Lalita Tripura Sundari, the defeat of Bhandasura, the mystical architecture of Sri Nagara, and embeds the Lalita Sahasranama and Lalita Trishati.",
+      "Upasamhara Pada (Cosmic Dissolution): Concludes the Mahapurana by explaining the cycles of Kalpas, pralaya (dissolution of the elements), and final philosophical truths."
+    ],
+    "bestFor": "Shakta/Sri Vidya devotees, Hindi readers, and anyone wanting the scriptural context behind the Lalita Sahasranama and Lalita Trishati.",
+    "skipIf": "You are looking for Part 1's primary cosmic-egg creation chapters (Prakriya & Anushanga Padas—start with Pratham Khand first)."
   }
 ]
