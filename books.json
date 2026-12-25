@@ -390,5 +390,33 @@
     ],
     "bestFor": "Beginners and Hindi readers wanting a concise, illustrated Gita Press Purana focused on bhakti, Mathura pilgrimage traditions, and Nachiketa's afterlife dialogue.",
     "skipIf": "You want a full unabridged Sanskrit-verse edition (this concise illustrated Gita Press edition condenses the 24,000-verse tradition into clear Hindi)."
+  },
+  {
+    "id": "linga-mahapurana-chowkhamba",
+    "title": "Linga Mahapurana (Chowkhamba Sanskrit Series)",
+    "author": "Sage Vedavyasa (Tr. Dwarka Prasad Mishra Shastri — Chowkhamba)",
+    "year": 1995,
+    "cover": "covers/linga-mahapurana.jpg",
+    "coverColor": "#2d2a4a",
+    "category": "Scripture",
+    "difficulty": "Dense",
+    "style": "Sanskrit + Hindi Commentary",
+    "readingTime": "22–28 hours",
+    "pages": 958,
+    "publicDomain": false,
+    "tags": ["puranas", "hindu-scripture", "chowkhamba", "linga-purana", "shiva", "lingodbhava", "pashupata-yoga", "ashtamurti", "moksha", "hindi", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Linga+Mahapuran+Dwarka+Prasad+Mishra+Chowkhamba",
+    "coreThesis": "One of the core Shaiva Mahapuranas, explaining the cosmic symbolism of the Shiva Linga as the infinite pillar of light (Lingodbhava), Shiva's eightfold cosmic manifestation (Ashtamurti), and the inner discipline of Pashupata Yoga leading to liberation.",
+    "questions": [
+      "What does the Shiva Linga symbolize in Hindu scripture, and where does the Lingodbhava story appear?",
+      "Which Purana teaches Pashupata Yoga, Ashtamurti, and Shiva-bhakti in full?"
+    ],
+    "keyIdeas": [
+      "Lingodbhava (The Infinite Pillar of Light): Narrates how Brahma and Vishnu encountered a boundless blazing column of light, establishing the Linga as the formless-yet-manifest symbol of Supreme Reality.",
+      "Ashtamurti & Cosmology: Explains how Shiva sustains the cosmos through eight visible forms (water, earth, fire, air, space, mind, sun, and moon) while remaining transcendent.",
+      "Pashupata Yoga & Liberation: Details the philosophy of Pashu (the bound soul) and Pashupati (the liberator), pranayama, Panchakshara meditation, and Shraddha/karma ethics leading to Moksha."
+    ],
+    "bestFor": "Serious readers and Hindi/Sanskrit students wanting Dwarka Prasad Mishra Shastri's full Chowkhamba translation covering both Purvabhaga and Uttarabhaga.",
+    "skipIf": "You want a lighter introductory read on Shiva stories (start with Shiva Mahapurana Pratham Khand if you prefer narrative storytelling over dense ritual and Yoga manuals)."
   }
 ]
