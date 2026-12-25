@@ -250,5 +250,33 @@
     ],
     "bestFor": "Readers seeking a clear, traditional Hindi edition that goes beyond fear-based myths to show both the ethical/scientific Achara chapters and the complete Preta Kalpa teachings.",
     "skipIf": "You only want the short 16-chapter funeral condensation (look for Garud Puran Sarodhaar Code 1416) or prefer an English scholarly translation (like M.N. Dutt)."
+  },
+  {
+    "id": "agni-purana-gita-press",
+    "title": "Agni Purana (Parts 1 & 2 — Complete Hindi Set)",
+    "author": "Sage Vedavyasa (Gita Press, Gorakhpur — Code 1362)",
+    "year": 1998,
+    "cover": "https://archive.org/services/img/agni-puran-gita-press",
+    "coverColor": "#8a3319",
+    "category": "Scripture",
+    "difficulty": "Dense",
+    "style": "Encyclopedic Purana (Hindi)",
+    "readingTime": "25–32 hours",
+    "pages": 1000,
+    "publicDomain": false,
+    "tags": ["puranas", "hindu-scripture", "gita-press", "agni-purana", "encyclopedia", "vastu", "ayurveda", "poetics", "yoga", "hindi", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Agni+Puran+Code+1362+Gita+Press+Gorakhpur",
+    "coreThesis": "Narrated by Lord Agni to Sage Vashishtha across 383 chapters, the Agni Purana is the great encyclopedia of the Puranas—combining epic summaries, temple rituals, and Ashtanga Yoga with Vastu architecture, Ayurveda, statecraft, and Sanskrit poetics.",
+    "questions": [
+      "Which Purana acts like an encyclopedia of ancient Indian sciences (Vastu, Ayurveda, poetics, and statecraft)?",
+      "Where can I read summaries of the Ramayana and Mahabharata alongside yoga and temple architecture?"
+    ],
+    "keyIdeas": [
+      "Agni–Vashishtha Frame & Epics: Summarizes the avatars of Vishnu alongside condensed versions of the Ramayana, Mahabharata, and Harivamsha.",
+      "Applied Sciences (Vastu & Ayurveda): Preserves technical treatises on town planning, temple iconography, human medicine (Dhanvantari tradition), and veterinary care for horses and elephants.",
+      "Poetics, Grammar & Yoga: Contains classic chapters on Alankara Shastra (figures of speech and Rasa theory), Sanskrit prosody, Ashtanga Yoga, and Yama-Gita."
+    ],
+    "bestFor": "Readers and researchers who want one comprehensive Hindi reference uniting Puranic narrative with ancient Indian architecture, medicine, and literary theory.",
+    "skipIf": "You want a light, single-story devotional read—the Agni Purana jumps rapidly between technical subjects like an ancient reference manual."
   }
 ]
