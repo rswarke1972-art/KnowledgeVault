@@ -334,5 +334,33 @@
     ],
     "bestFor": "Bhakti practitioners and Hindi readers wanting full Sanskrit verses and commentary on Dasham Skandha (Krishna Lila) and the Uddhava Gita.",
     "skipIf": "You want Skandhas 1–6 (creation, Dhruva, Kapila, Jadabharata) or Skandhas 7–8 (Prahlada & Gajendra Moksha)—check Bhag 1 for the opening cantos."
+  },
+  {
+    "id": "matsya-purana-gita-press",
+    "title": "Matsya Purana (Gita Press)",
+    "author": "Sage Vedavyasa (Gita Press, Gorakhpur — Code 557)",
+    "year": 1995,
+    "cover": "covers/matsya-purana.jpg",
+    "coverColor": "#1d4a5c",
+    "category": "Scripture",
+    "difficulty": "Intermediate",
+    "style": "Classical Purana (Sanskrit + Hindi)",
+    "readingTime": "24–30 hours",
+    "pages": 1080,
+    "publicDomain": false,
+    "tags": ["puranas", "hindu-scripture", "gita-press", "matsya-purana", "vastu", "tirtha", "narmada", "kartikeya", "hindi", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Matsya+Puran+Code+557+Gita+Press+Gorakhpur",
+    "coreThesis": "Framed as Lord Vishnu's Matsya Avatar instructing King Vaivasvata Manu during the cosmic deluge, the Matsya Purana blends foundational flood cosmology and Kartikeya's birth with authoritative chapters on Vastu architecture, sacred Narmada and Prayaga pilgrimages, and royal dharma.",
+    "questions": [
+      "Where does the Hindu account of King Manu, the great flood, and Matsya Avatar appear in full?",
+      "Which Purana is famous for Vastu Shastra, temple architecture, and Narmada / Prayaga pilgrimage traditions?"
+    ],
+    "keyIdeas": [
+      "Manu & The Cosmic Deluge: Opens with Vaivasvata Manu saving a tiny fish that grows to cosmic scale, tying his ark to Matsya's horn with Vasuki, and receiving timeless wisdom across the flooded universe.",
+      "Vastu Shastra & Iconography: Preserves classical guidelines on soil testing, town and temple layout, pillar proportions, and the consecration of sacred images.",
+      "Sacred Geography & Tarakasura: Details Parvati's penance, Kartikeya's slaying of Tarakasura, sixteen Mahadanas (great gifts), and extensive Tirtha-Mahatmya of the Narmada, Prayaga, and Kashi."
+    ],
+    "bestFor": "Hindi readers wanting the authentic Gita Press edition (Code 557) uniting Puranic storytelling with Vastu Shastra, pilgrimage lore, and classical Dharmashastra.",
+    "skipIf": "You want a short, condensed Puranic overview (check Brahma Purana Sankshipt first if you prefer a lighter 400-page read)."
   }
 ]
