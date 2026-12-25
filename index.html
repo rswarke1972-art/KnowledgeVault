@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KnowledgeVault — Find the Right Book Before You Buy</title>
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0d1117">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-mode">
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-mark">KV</span>
+        <div>
+          <h1>KnowledgeVault</h1>
+          <p class="tagline">Help people find the right book before they buy it.</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button id="compareDrawerBtn" class="btn-outline" title="Compare 2 Books">
+          Compare (<span id="compareCount">0</span>/2)
+        </button>
+        <div id="authHeaderSlot" class="auth-header-slot">
+          <button id="openAuthBtn" class="btn-gold-sm">Sign Up / Log In</button>
+        </div>
+        <button id="themeToggle" class="icon-btn" title="Toggle Light/Dark Mode">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- HERO & SEARCH -->
+    <section class="hero">
+      <h2>Discover books by <em>ideas</em>, compare approaches, and buy with confidence.</h2>
+      <p class="hero-sub">
+        Original analyses, tags, reader ratings, honest "Skip If" warnings, and side-by-side comparisons—no clutter, no PDFs.
+      </p>
+      <div class="search-bar-wrap">
+        <input type="text" id="searchInput" placeholder="Search by title, author, tag, or question (e.g. stoicism, loneliness, habits)...">
+        <button id="clearFiltersBtn" class="btn-ghost" style="display: none;">Reset</button>
+      </div>
+    </section>
+
+    <!-- EXPLORE IDEAS (QUESTION-FIRST DISCOVERY) -->
+    <section class="explore-ideas">
+      <div class="section-head">
+        <h3>💡 Explore Ideas</h3>
+        <span class="muted">Click a question to see the best books that answer it</span>
+      </div>
+      <div id="questionPills" class="question-pills"></div>
+      <div id="activeQuestionBanner" class="question-banner" style="display: none;"></div>
+    </section>
+
+    <!-- POPULAR TAGS -->
+    <section class="tags-bar-section">
+      <span class="tags-label">Tags:</span>
+      <div id="tagCloud" class="tag-cloud"></div>
+    </section>
+
+    <!-- CATEGORY & DIFFICULTY FILTERS -->
+    <section class="filters-bar">
+      <div id="categoryTabs" class="tabs">
+        <button class="tab active" data-cat="All">All</button>
+        <button class="tab" data-cat="Psychology">Psychology</button>
+        <button class="tab" data-cat="Philosophy">Philosophy</button>
+        <button class="tab" data-cat="Self Help">Self Help</button>
+        <button class="tab" data-cat="Fiction">Fiction</button>
+        <button class="tab" data-cat="Science">Science</button>
+        <button class="tab" data-cat="History">History</button>
+      </div>
+      <div class="difficulty-select-wrap">
+        <label for="difficultyFilter">Level:</label>
+        <select id="difficultyFilter">
+          <option value="All">All Levels</option>
+          <option value="Beginner">Beginner</option>
+          <option value="Intermediate">Intermediate</option>
+          <option value="Dense">Dense</option>
+        </select>
+      </div>
+    </section>
+
+    <!-- RESULTS COUNT -->
+    <div class="results-meta">
+      <span id="resultsCount">Loading vault...</span>
+    </div>
+
+    <!-- BOOK GRID -->
+    <section id="booksGrid" class="books-grid"></section>
+  </main>
+
+  <!-- FLOATING COMPARE BAR -->
+  <div id="compareBar" class="compare-bar" style="display: none;">
+    <div class="compare-bar-inner">
+      <div id="compareSelectedNames" class="compare-names"></div>
+      <div class="compare-bar-actions">
+        <button id="openCompareModalBtn" class="btn-gold" disabled>Compare Side-by-Side</button>
+        <button id="clearCompareBtn" class="btn-ghost">Clear</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- BOOK ANALYSIS MODAL -->
+  <div id="bookModal" class="modal" style="display: none;">
+    <div class="modal-card modal-wide">
+      <button class="modal-close" id="closeBookModal">&times;</button>
+      <div id="bookModalBody"></div>
+    </div>
+  </div>
+
+  <!-- SIDE-BY-SIDE COMPARISON MODAL -->
+  <div id="compareModal" class="modal" style="display: none;">
+    <div class="modal-card modal-wide">
+      <button class="modal-close" id="closeCompareModal">&times;</button>
+      <div id="compareModalBody"></div>
+    </div>
+  </div>
+
+  <!-- OPTIONAL SIGN UP / LOG IN MODAL -->
+  <div id="authModal" class="modal" style="display: none;">
+    <div class="modal-card modal-auth">
+      <button class="modal-close" id="closeAuthModal">&times;</button>
+      <div class="auth-tabs">
+        <button id="authTabSignup" class="auth-tab active">Sign Up</button>
+        <button id="authTabLogin" class="auth-tab">Log In</button>
+      </div>
+      <form id="authForm" class="auth-form">
+        <h3 id="authTitle">Create Reader Account</h3>
+        <p class="muted" style="margin-bottom:14px;">Rate books, share honest reviews, and help others decide before they buy.</p>
+        <div id="authNameWrap">
+          <label for="authName">Your Name</label>
+          <input type="text" id="authName" placeholder="e.g. Aarav, Zhuliya, Sahil">
+        </div>
+        <label for="authEmail">Email</label>
+        <input type="email" id="authEmail" placeholder="you@example.com" required>
+        <label for="authPassword">Password</label>
+        <input type="password" id="authPassword" placeholder="At least 4 characters" required>
+        <p id="authError" class="auth-error" style="display:none;"></p>
+        <button type="submit" class="btn-gold" style="width:100%; margin-top:10px;" id="authSubmitBtn">Create Account</button>
+      </form>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>KnowledgeVault</strong> — Independent book analyses, reader reviews &amp; comparisons. Affiliate links are disclosed.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
