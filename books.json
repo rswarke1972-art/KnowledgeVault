@@ -586,5 +586,89 @@
     ],
     "bestFor": "Pilgrims, history lovers, and Hindi readers wanting the single-volume Gita Press Sankshipt condensation (Code 279) of India's largest Purana.",
     "skipIf": "You want the unabridged 81,000-verse multi-volume Sanskrit-English translation (which spans 20+ volumes in the Motilal Banarsidass edition)."
+  },
+  {
+    "id": "bhavishya-purana-gita-press",
+    "title": "Bhavishya Purana (Sankshipt, Sachitra — Gita Press)",
+    "author": "Sage Vedavyasa (Gita Press, Gorakhpur — Code 584)",
+    "year": 1998,
+    "cover": "covers/bhavishya-purana.jpg",
+    "coverColor": "#962417",
+    "category": "Scripture",
+    "difficulty": "Intermediate",
+    "style": "Illustrated Purana (Hindi)",
+    "readingTime": "16–20 hours",
+    "pages": 640,
+    "publicDomain": false,
+    "tags": ["puranas", "hindu-scripture", "gita-press", "bhavishya-purana", "surya-worship", "vratas", "prophecy", "ethics", "hindi", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Bhavishya+Puran+Code+584+Gita+Press+Gorakhpur",
+    "coreThesis": "Unique among the Mahapuranas for its focus on Surya (Sun) worship, daily sadachara (ethical conduct), calendar vratas, and prophetic chronicles across its Brahma, Madhyama, Pratisarga, and Uttara Parvas.",
+    "questions": [
+      "Which Purana focuses on Surya (Sun) worship, ethical conduct, and prophetic chronicles of future eras?",
+      "Where can I read the Gita Press Bhavishya Purana in Hindi?"
+    ],
+    "keyIdeas": [
+      "Surya Upasana & Vratas: Preserves detailed traditions of Sun worship, solar festivals, and household religious observances.",
+      "Sadachara & Dharma: Outlines daily discipline, charity, social duties, and Yuga-based moral guidance.",
+      "Pratisarga & Prophetic Chronicles: Famous for its forward-looking accounts of future dynasties, cultural shifts, and changing eras."
+    ],
+    "bestFor": "Hindi readers wanting Gita Press's illustrated Mota-Type condensation (Code 584) covering Surya traditions, vratas, and future-era chronicles.",
+    "skipIf": "You are looking for a strictly historical-critical text—the Pratisarga Parva contains later interpolated layers alongside ancient solar lore."
+  },
+  {
+    "id": "vayu-purana-hindi-sahitya-sammelan",
+    "title": "Vayu Purana (Hindi Sahitya Sammelan, Prayag)",
+    "author": "Sage Vedavyasa (Tr. Rampratap Tripathi Shastri — Hindi Sahitya Sammelan)",
+    "year": 1987,
+    "cover": "https://archive.org/services/img/wg1194",
+    "coverColor": "#3b4252",
+    "category": "Scripture",
+    "difficulty": "Dense",
+    "style": "Sanskrit + Hindi Translation",
+    "readingTime": "24–30 hours",
+    "pages": 1160,
+    "publicDomain": false,
+    "tags": ["puranas", "hindu-scripture", "hindi-sahitya-sammelan", "vayu-purana", "shiva", "genealogy", "music", "geography", "hindi", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Vayu+Purana+Hindi+Sahitya+Sammelan+Prayag",
+    "coreThesis": "One of the oldest and most historically prized Mahapuranas, narrated by Vayu (the Wind God) and celebrated for preserving ancient Solar and Lunar royal genealogies, sacred geography, astronomy, Pashupata Shiva worship, and Gandharva Veda musicology.",
+    "questions": [
+      "Which Purana is considered the most important for ancient Indian royal genealogies and history?",
+      "Where can I find Puranic chapters on Gandharva Veda (music), astronomy, and Jambudvipa geography?"
+    ],
+    "keyIdeas": [
+      "Vamshanucharita (Historical Genealogies): Preserves detailed lineages of ancient kings, sages, and early Indian dynasties.",
+      "Cosmology, Geography & Music: Covers creation cycles (Sarga & Pratisarga), Jambudvipa, planetary motion, and classical music theory (Gandharva Veda).",
+      "Shaiva & Pashupata Tradition: Shares deep philosophical overlap with the Brahmanda Purana on Shiva's cosmic majesty and Yoga."
+    ],
+    "bestFor": "Serious students of ancient Indian history, Puranic genealogies, and Rampratap Tripathi Shastri's complete 1,160-page Prayag translation.",
+    "skipIf": "You want a short, illustrated devotional summary—this is a full scholarly translation."
+  },
+  {
+    "id": "brahma-vaivarta-purana-gita-press",
+    "title": "Brahma Vaivarta Purana (Sankshipt, Sachitra — Gita Press)",
+    "author": "Sage Vedavyasa (Gita Press, Gorakhpur — Code 631)",
+    "year": 1995,
+    "cover": "covers/brahma-vaivarta-purana.jpg",
+    "coverColor": "#a8821e",
+    "category": "Scripture",
+    "difficulty": "Beginner",
+    "style": "Illustrated Purana (Hindi)",
+    "readingTime": "16–20 hours",
+    "pages": 620,
+    "publicDomain": false,
+    "tags": ["puranas", "hindu-scripture", "gita-press", "brahma-vaivarta-purana", "krishna-lila", "radha", "ganesha", "shaktism", "hindi", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Brahma+Vaivarta+Puran+Code+631+Gita+Press+Gorakhpur",
+    "coreThesis": "Organized into Brahma, Prakriti, Ganesha, and Sri Krishna Janma Khandas, the Brahma Vaivarta Purana presents Radha and Krishna as the supreme non-dual reality while celebrating the Divine Mother (Prakriti) and the life of Lord Ganesha.",
+    "questions": [
+      "Which Purana highlights Radha-Krishna devotion alongside the Ganesha Khanda and Prakriti Khanda?",
+      "Where can I read the Puranic accounts of Durga, Lakshmi, Saraswati, and Ganesha together?"
+    ],
+    "keyIdeas": [
+      "Prakriti Khanda: Explores the manifestations and worship of Goddesses Durga, Lakshmi, Saraswati, Savitri, and Radha as expressions of Mulaprakriti.",
+      "Ganesha Khanda: Narrates the birth, elephant-headed transformation, and devotional glories of Lord Ganesha.",
+      "Sri Krishna Janma Khanda: Retells Krishna's Goloka, Vrindavan, and Dwarka lilas with deep emphasis on Radha-Krishna bhakti."
+    ],
+    "bestFor": "Bhakti readers and Hindi-speaking families wanting Gita Press's illustrated Mota-Type edition (Code 631) uniting Radha-Krishna, Devi, and Ganesha stories.",
+    "skipIf": "You prefer a strictly historical or Vedic-ritual focus—this Purana is deeply devotional and mystical."
   }
 ]
