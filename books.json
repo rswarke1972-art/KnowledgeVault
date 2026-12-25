@@ -1,1 +1,30 @@
-[]
+[
+  {
+    "id": "brahma-purana-gita-press",
+    "title": "Brahma Purana (Sankshipt)",
+    "author": "Sage Vyasa (Gita Press, Gorakhpur Edition)",
+    "year": 1947,
+    "cover": "",
+    "coverColor": "#7a2e1d",
+    "category": "Scripture",
+    "difficulty": "Intermediate",
+    "style": "Classical Purana (Hindi)",
+    "readingTime": "12–16 hours",
+    "pages": 434,
+    "publicDomain": false,
+    "tags": ["puranas", "hindu-scripture", "gita-press", "mythology", "tirtha", "sankhya-yoga", "krishna-lila", "karma", "hindi", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Brahma+Purana+Gita+Press+Gorakhpur",
+    "coreThesis": "One of the eighteen Mahapuranas (often called the Adi Purana), weaving cosmic creation, royal lineages, sacred pilgrimage geography, Sri Krishna's lilas, and Sankhya-Yoga ethics into a single devotional and moral guide.",
+    "questions": [
+      "Which Purana should I read first to understand Puranic cosmology and pilgrimage traditions?",
+      "Where can I read about King Indradyumna, Puri Jagannath, and the Gautami Ganga?"
+    ],
+    "keyIdeas": [
+      "Cosmology and Dynasties: Opens in Naimisharanya with cosmic creation, the 14 Manvantaras, King Prithu, and the Solar and Lunar royal lineages.",
+      "Sacred Geography (Tirtha-Mahatmya): Contains extensive narratives on Purushottama Kshetra (Puri), Konark Sun Temple, and the sanctity of the Gautami (Godavari) river.",
+      "Bhakti, Karma, and Philosophy: Blends detailed episodes of Sri Krishna's Vrindavan and Mathura lilas with householder ethics, karmic consequences, Yoga, and Sankhya teachings on cosmic dissolution."
+    ],
+    "bestFor": "Hindi readers seeking an authentic, accessible Gita Press edition covering Puranic stories, sacred tirthas (especially Puri & Godavari), and foundational Hindu ethics.",
+    "skipIf": "You need an English translation or word-for-word Sanskrit shlokas—this concise Gita Press edition presents a flowing Hindi narrative summary rather than full Sanskrit verse-by-verse commentary."
+  }
+]
