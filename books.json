@@ -670,5 +670,117 @@
     ],
     "bestFor": "Bhakti readers and Hindi-speaking families wanting Gita Press's illustrated Mota-Type edition (Code 631) uniting Radha-Krishna, Devi, and Ganesha stories.",
     "skipIf": "You prefer a strictly historical or Vedic-ritual focus—this Purana is deeply devotional and mystical."
+  },
+  {
+    "id": "valmiki-ramayana-gita-press",
+    "title": "Shrimad Valmiki Ramayana (Sachitra, Hindi Anuwad — Gita Press)",
+    "author": "Maharshi Valmiki (Gita Press, Gorakhpur — Code 77)",
+    "year": 1995,
+    "cover": "covers/valmiki-ramayana.jpg",
+    "coverColor": "#b8961e",
+    "category": "Scripture",
+    "difficulty": "Intermediate",
+    "style": "Itihasa / Epic (Sanskrit + Hindi)",
+    "readingTime": "45–60 hours",
+    "pages": 2621,
+    "publicDomain": false,
+    "tags": ["itihasa", "ramayana", "hindu-scripture", "gita-press", "rama", "dharma", "hanuman", "ethics", "hindi", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Shrimad+Valmiki+Ramayana+Code+77+Gita+Press+Gorakhpur",
+    "coreThesis": "The Adi-Kavya (first Sanskrit epic) by Maharshi Valmiki, presenting the complete 24,000-verse life of Sri Rama across all seven Kandas—from Bala and Ayodhya to Sundara and Yuddha Kanda—as a living study of dharma, loyalty, grief, and moral courage.",
+    "questions": [
+      "Which edition of the Valmiki Ramayana includes original Sanskrit verses with clear Hindi translation?",
+      "How does Valmiki Ramayana differ from Ramcharitmanas in style and detail?"
+    ],
+    "keyIdeas": [
+      "Seven Kandas in Full: Covers Bala, Ayodhya, Aranya, Kishkindha, Sundara, Yuddha, and Uttara Kanda with numbered Sanskrit shlokas and Hindi prose.",
+      "Dharma Under Pressure: Explores impossible moral dilemmas—exile, duty to parents, friendship with Sugriva, and leadership during war.",
+      "Sundara Kanda & Hanuman: Preserves Hanuman's leap to Lanka, meeting with Sita, and the moral turning point before the war."
+    ],
+    "bestFor": "Readers wanting the authentic, complete Gita Press Valmiki Ramayana (Code 77) with original Sanskrit shlokas and Hindi translation.",
+    "skipIf": "You want a poetic Awadhi devotional retelling (read Tulsidas's Ramcharitmanas instead) or a short 300-page summary."
+  },
+  {
+    "id": "yoga-sutras-patanjali-swami-veda-bharati",
+    "title": "Yoga Sutras of Patanjali with Vyasa's Exposition (Vol. II: Sadhana-Pada)",
+    "author": "Patanjali / Tr. Swami Veda Bharati (Motilal Banarsidass)",
+    "year": 2001,
+    "cover": "covers/yoga-sutras-patanjali.jpg",
+    "coverColor": "#b84f1d",
+    "category": "Philosophy",
+    "difficulty": "Dense",
+    "style": "Classical Yoga Commentary (English + Sanskrit)",
+    "readingTime": "20–28 hours",
+    "pages": 923,
+    "publicDomain": false,
+    "tags": ["yoga", "patanjali", "philosophy", "meditation", "ashtanga-yoga", "vyasa-bhashya", "psychology", "motilal-banarsidass", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Yoga+Sutras+of+Patanjali+Swami+Veda+Bharati+Motilal+Banarsidass",
+    "coreThesis": "An exhaustive, meditative commentary on Patanjali's Sadhana-Pada alongside Vyasa's classical Bhashya—unpacking the five kleshas (root causes of suffering), karma-vipaka, and the first five limbs of Ashtanga Yoga (Yama, Niyama, Asana, Pranayama, Pratyahara).",
+    "questions": [
+      "What is the deepest classical commentary on Patanjali's Yoga Sutras and the five kleshas?",
+      "Where can I study Vyasa's Bhashya on Ashtanga Yoga in English?"
+    ],
+    "keyIdeas": [
+      "Kriya Yoga & The Five Kleshas: Analyzes ignorance (avidya), egoism, attachment, aversion, and fear of death as the roots of mental suffering.",
+      "Vyasa's Classical Exposition: Translates and unpacks Vyasa's foundational commentary plus classical sub-commentaries word by word.",
+      "Outer Limbs of Ashtanga Yoga: Grounds ethical restraint (Yama/Niyama), posture, breath regulation (Pranayama), and sensory withdrawal (Pratyahara) in direct meditative practice."
+    ],
+    "bestFor": "Serious yoga practitioners and philosophy students ready for a rigorous 900-page deep dive into Sadhana-Pada and Vyasa's Bhashya.",
+    "skipIf": "You want a beginner's 100-page introduction to the Yoga Sutras (start with Swami Satchidananda or Edwin Bryant's shorter overview first)."
+  },
+  {
+    "id": "siva-sutras-jaideva-singh",
+    "title": "Siva Sutras: The Yoga of Supreme Identity",
+    "author": "Vasugupta / Tr. Jaideva Singh (Motilal Banarsidass)",
+    "year": 1979,
+    "cover": "covers/siva-sutras.jpg",
+    "coverColor": "#1e2430",
+    "category": "Philosophy",
+    "difficulty": "Dense",
+    "style": "Kashmir Shaivism + Commentary (English + Sanskrit)",
+    "readingTime": "10–14 hours",
+    "pages": 332,
+    "publicDomain": false,
+    "tags": ["kashmir-shaivism", "siva-sutras", "philosophy", "non-duality", "consciousness", "meditation", "motilal-banarsidass", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Siva+Sutras+Jaideva+Singh+Motilal+Banarsidass",
+    "coreThesis": "The foundational scripture of non-dual Kashmir Shaivism (Trika), revealed to Vasugupta and explained through Kshemaraja's Vimarshini commentary—teaching that pure Consciousness (Chaitanya) is the sole reality and liberation comes by recognizing one's identity with Shiva.",
+    "questions": [
+      "What is the best starting text to understand Kashmir Shaivism and non-dual consciousness?",
+      "How does Kashmir Shaivism differ from classical Patanjali Yoga?"
+    ],
+    "keyIdeas": [
+      "Chaitanyam Atma (Consciousness is the Self): Opens with the aphorism that reality is not separate matter and spirit, but one vibrant, aware Consciousness.",
+      "Three Upayas (Paths of Realization): Maps Shambhavopaya (direct insight), Shaktopaya (refining thought-energy), and Anavopaya (breath, mantra, and body).",
+      "Kshemaraja's Vimarshini Commentary: Jaideva Singh translates every sutra with Sanskrit text, Kshemaraja's commentary, and clear philosophical notes."
+    ],
+    "bestFor": "Philosophy readers and meditators drawn to non-duality, Kashmir Shaivism, and consciousness studies.",
+    "skipIf": "You dislike technical Sanskrit philosophical terminology—keep a notebook handy for terms like Spanda, Vimarsha, and Maya."
+  },
+  {
+    "id": "rigveda-griffith",
+    "title": "The Hymns of the Rigveda (Motilal Banarsidass)",
+    "author": "Vedic Rishis / Tr. Ralph T.H. Griffith (Motilal Banarsidass)",
+    "year": 1896,
+    "cover": "https://archive.org/services/img/in.gov.ignca.16311",
+    "coverColor": "#5c3a21",
+    "category": "Scripture",
+    "difficulty": "Dense",
+    "style": "Vedic Samhita (English Translation)",
+    "readingTime": "30–40 hours",
+    "pages": 997,
+    "publicDomain": true,
+    "tags": ["vedas", "rigveda", "hindu-scripture", "shruti", "poetry", "cosmology", "motilal-banarsidass", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Hymns+of+the+Rigveda+Ralph+Griffith+Motilal+Banarsidass",
+    "coreThesis": "The oldest surviving Sanskrit text (1,028 hymns across 10 Mandalas), preserving early Vedic poetry to Agni, Indra, Soma, and Ushas alongside profound philosophical inquiries like the Nasadiya Sukta (Hymn of Creation).",
+    "questions": [
+      "Which English translation of the complete Rigveda is easiest to access and read first?",
+      "Where does the Nasadiya Sukta (Hymn of Creation) appear?"
+    ],
+    "keyIdeas": [
+      "Ten Mandalas (1,028 Suktas): Presents the complete corpus of Rigvedic hymns arranged by family books and deity invocations.",
+      "Rta & Cosmic Order: Explores early Vedic concepts of cosmic truth/harmony (Rta), sacrifice, dawn (Ushas), and nature's forces.",
+      "Philosophical Seeds (Mandala 10): Includes the famous Nasadiya Sukta ('Whence this creation has arisen...') and Purusha Sukta."
+    ],
+    "bestFor": "English readers wanting a complete, accessible public-domain translation of all 10 Mandalas in one place.",
+    "skipIf": "You want modern linguistic/academic precision (read Stephanie Jamison & Joel Brereton's 3-volume Oxford translation instead—Griffith's 1896 Victorian verse is dated in places)."
   }
 ]
