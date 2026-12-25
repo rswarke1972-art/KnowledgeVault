@@ -278,5 +278,61 @@
     ],
     "bestFor": "Readers and researchers who want one comprehensive Hindi reference uniting Puranic narrative with ancient Indian architecture, medicine, and literary theory.",
     "skipIf": "You want a light, single-story devotional read—the Agni Purana jumps rapidly between technical subjects like an ancient reference manual."
+  },
+  {
+    "id": "srimad-bhagavat-mahapuran-bhag-1-gita-press",
+    "title": "Srimad Bhagavat Mahapuran (Vyakhyasahit) — Bhag 1: Skandha 1–6 (Gita Press)",
+    "author": "Sage Vedavyasa (Gita Press, Gorakhpur)",
+    "year": 1990,
+    "cover": "covers/bhagavat-bhag-1.jpg",
+    "coverColor": "#7c3f18",
+    "category": "Scripture",
+    "difficulty": "Intermediate",
+    "style": "Sanskrit + Hindi Vyakhya",
+    "readingTime": "35–45 hours",
+    "pages": 1617,
+    "publicDomain": false,
+    "tags": ["puranas", "hindu-scripture", "gita-press", "bhagavatam", "bhakti", "sankhya-yoga", "dhruva", "jadabharata", "hindi", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Srimad+Bhagavat+Mahapuran+Vyakhyasahit+Gita+Press",
+    "coreThesis": "The first half (Skandhas 1 through 6) of the Gita Press commentary edition of the Srimad Bhagavatam, building the philosophical and devotional foundation from King Parikshit's seven-day inquiry and Kapila's Sankhya-Yoga to Dhruva, Jadabharata, and Ajamila's redemption.",
+    "questions": [
+      "Where should I start reading the Srimad Bhagavatam with full Hindi commentary?",
+      "Which scripture contains Kapila's Sankhya-Yoga to Devahuti, Dhruva, Jadabharata, and Ajamila's story?"
+    ],
+    "keyIdeas": [
+      "Skandhas 1–2 (The Inquiry & Cosmic Form): Opens with Vyasa's inner discontent, Narada's counsel, King Parikshit's curse, and Sukadeva Goswami revealing the four-verse essence (Chatushloki Bhagavata).",
+      "Skandhas 3–4 (Kapila, Varaha & Dhruva): Presents Vidura–Maitreya dialogues, Kapiladeva's Sankhya-Bhakti teachings to Devahuti, Daksha's yajna, Dhruva's penance, and King Prithu.",
+      "Skandhas 5–6 (Jadabharata & Ajamila): Maps cosmic geography alongside Rishabhadeva's renunciation, Jadabharata's enlightenment, Narayana Kavacha, and the power of the divine name in Ajamila's liberation."
+    ],
+    "bestFor": "Dedicated Hindi readers who want the detailed Sanskrit-plus-Hindi Vyakhya edition covering the opening six Skandhas before entering Krishna-lila.",
+    "skipIf": "You are specifically looking for Sri Krishna's Vrindavan/Mathura lilas and the Uddhava Gita (those are in Bhag 2, Skandhas 9–12)."
+  },
+  {
+    "id": "srimad-bhagavat-mahapuran-bhag-2-gita-press",
+    "title": "Srimad Bhagavat Mahapuran (Vyakhyasahit) — Bhag 2: Skandha 9–12 (Gita Press)",
+    "author": "Sage Vedavyasa (Gita Press, Gorakhpur)",
+    "year": 1990,
+    "cover": "covers/bhagavat-bhag-2.jpg",
+    "coverColor": "#7c3f18",
+    "category": "Scripture",
+    "difficulty": "Intermediate",
+    "style": "Sanskrit + Hindi Vyakhya",
+    "readingTime": "35–45 hours",
+    "pages": 1520,
+    "publicDomain": false,
+    "tags": ["puranas", "hindu-scripture", "gita-press", "bhagavatam", "krishna-lila", "uddhava-gita", "bhakti", "kaliyuga", "hindi", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Srimad+Bhagavat+Mahapuran+Vyakhyasahit+Part+2+Gita+Press",
+    "coreThesis": "The culminating volume (Skandhas 9 through 12) of the Srimad Bhagavatam with Hindi commentary—moving from the Solar and Lunar royal lineages into the complete 10th Skandha of Sri Krishna's lilas, the Uddhava Gita, and Parikshit's final liberation.",
+    "questions": [
+      "Where can I read the complete 10th Skandha (Dasham Skandha) of Sri Krishna's life with Hindi commentary?",
+      "Which scripture contains the Uddhava Gita (Krishna's final discourse before leaving Earth)?"
+    ],
+    "keyIdeas": [
+      "Skandha 9 (Royal Lineages): Chronicles the Surya and Chandra dynasties—including Ambarisha, Rama, Yayati, and the rise of the Yadava clan.",
+      "Skandha 10 (Dasham Skandha — Krishna Lila): The heart of the Bhagavatam, detailing Krishna's birth in Mathura, Vrindavan childhood, Govardhana, Rasa Lila, Dwarka, and Sudama.",
+      "Skandhas 11–12 (Uddhava Gita & Conclusion): Preserves Krishna's final philosophical discourse to Uddhava (including the 24 Gurus of the Avadhuta), Kaliyuga's prophecies, and King Parikshit's liberation."
+    ],
+    "bestFor": "Bhakti practitioners and Hindi readers wanting full Sanskrit verses and commentary on Dasham Skandha (Krishna Lila) and the Uddhava Gita.",
+    "skipIf": "You want Skandhas 1–6 (creation, Dhruva, Kapila, Jadabharata) or Skandhas 7–8 (Prahlada & Gajendra Moksha)—check Bhag 1 for the opening cantos."
   }
 ]
