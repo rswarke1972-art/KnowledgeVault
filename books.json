@@ -362,5 +362,33 @@
     ],
     "bestFor": "Hindi readers wanting the authentic Gita Press edition (Code 557) uniting Puranic storytelling with Vastu Shastra, pilgrimage lore, and classical Dharmashastra.",
     "skipIf": "You want a short, condensed Puranic overview (check Brahma Purana Sankshipt first if you prefer a lighter 400-page read)."
+  },
+  {
+    "id": "varaha-purana-gita-press",
+    "title": "Varaha Purana (Sankshipt, Sachitra — Gita Press)",
+    "author": "Sage Vedavyasa (Gita Press, Gorakhpur — Code 1361)",
+    "year": 1995,
+    "cover": "covers/varaha-purana.jpg",
+    "coverColor": "#2d4a36",
+    "category": "Scripture",
+    "difficulty": "Beginner",
+    "style": "Illustrated Purana (Hindi)",
+    "readingTime": "6–8 hours",
+    "pages": 210,
+    "publicDomain": false,
+    "tags": ["puranas", "hindu-scripture", "gita-press", "varaha-purana", "bhudevi", "mathura", "tirtha", "nachiketa", "karma", "hindi", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Varaha+Puran+Code+1361+Gita+Press+Gorakhpur",
+    "coreThesis": "Structured as a direct dialogue between Lord Varaha (the Boar avatar of Vishnu) and Bhudevi (Mother Earth) after rescuing her from the cosmic ocean, the Varaha Purana blends Mathura-Vrindavan pilgrimage lore, daily dharma, and Nachiketa's journey to Yamaloka.",
+    "questions": [
+      "Which Purana is told as a dialogue between Lord Varaha and Mother Earth (Bhudevi)?",
+      "Where can I read the Mathura-Vrindavan Tirtha Mahatmya and the Puranic story of Nachiketa in Yamaloka?"
+    ],
+    "keyIdeas": [
+      "Varaha–Bhudevi Dialogue: Opens after Lord Varaha lifts Earth from Rasatala, answering Bhudevi's questions on creation, cosmic order, vratas, and liberation.",
+      "Mathura & Vraja Mahatmya: Celebrates Mathura, the Yamuna, and Vraja's sacred forests as Lord Vishnu's most beloved earthly kshetra, alongside other major Bharatavarsha tirthas.",
+      "Nachiketa & Yamaloka: Narrates Nachiketa's fearless visit to Yamaraja's realm, revealing karma-vipaka, justice, and how righteous living leads to Moksha."
+    ],
+    "bestFor": "Beginners and Hindi readers wanting a concise, illustrated Gita Press Purana focused on bhakti, Mathura pilgrimage traditions, and Nachiketa's afterlife dialogue.",
+    "skipIf": "You want a full unabridged Sanskrit-verse edition (this concise illustrated Gita Press edition condenses the 24,000-verse tradition into clear Hindi)."
   }
 ]
