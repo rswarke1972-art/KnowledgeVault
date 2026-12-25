@@ -54,5 +54,33 @@
     ],
     "bestFor": "Readers who want one of the most structured, philosophical, and devotional Mahapuranas in Shri Munilal Gupta's classic Gita Press Hindi translation.",
     "skipIf": "You are looking for an English translation (check H.H. Wilson or Bibek Debroy instead) or a quick 2-hour overview."
+  },
+  {
+    "id": "shiv-mahapurana-pratham-khand-gita-press",
+    "title": "Shri Shiva Mahapurana: Pratham Khand (Poorvardh)",
+    "author": "Sage Vedavyasa (Gita Press, Gorakhpur — Code 2223)",
+    "year": 2000,
+    "cover": "https://archive.org/services/img/shiva-mahapuran-part-1-first-half-by-veda-vyas-with-explanation-and-illustration-gita-press",
+    "coverColor": "#28364a",
+    "category": "Scripture",
+    "difficulty": "Intermediate",
+    "style": "Classical Purana (Sanskrit + Hindi)",
+    "readingTime": "18–24 hours",
+    "pages": 720,
+    "publicDomain": false,
+    "tags": ["puranas", "hindu-scripture", "gita-press", "shiva", "rudra-samhita", "rudraksha", "panchakshara", "parvati", "hindi", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Shiv+Mahapuran+Code+2223+Gita+Press+Gorakhpur",
+    "coreThesis": "The first volume (Poorvardh) of the unabridged Gita Press Shiva Mahapurana, uniting the Vidyeshvara Samhita's practical Shaiva worship (Pranava, Panchakshara, Rudraksha, and Parthiva Linga) with the five narrative khands of the Rudra Samhita.",
+    "questions": [
+      "Which Purana explains the meaning of Om Namah Shivaya, Rudraksha, and Linga worship in detail?",
+      "Where can I read the complete stories of Sati, Parvati, Shiva-Parvati marriage, and Kartikeya?"
+    ],
+    "keyIdeas": [
+      "Vidyeshvara Samhita: Explains the rules of listening to the Purana, Parthiva (clay) Linga worship, the significance of Om and the Panchakshara mantra, and wearing Bhasma and Rudraksha.",
+      "Rudra Samhita (Srishti, Sati & Parvati Khands): Traces cosmic creation from Shiva and Adyashakti, Daksha's yajna and Sati's story, and Parvati's penance leading to her marriage with Shiva.",
+      "Kumar & Yuddha Khands: Covers the birth of Kartikeya, the slaying of Tarakasura, Tripurasura, and Jalandhara—paired with original Sanskrit shlokas and clear Hindi commentary."
+    ],
+    "bestFor": "Devotees and Hindi readers who want the full, unabridged Gita Press edition (Code 2223) with original Sanskrit verses rather than a condensed summary.",
+    "skipIf": "You only want Volume 2 (Shatarudra, Kotirudra, Uma, Kailasa & Vayaviya Samhitas—that is Code 2224) or want a short one-volume overview (look for Code 789 Sankshipt Shiv Puran instead)."
   }
 ]
