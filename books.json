@@ -446,5 +446,145 @@
     ],
     "bestFor": "Beginners and Hindi readers wanting an illustrated, concise Gita Press Purana that unites philosophy (Ishvara Gita & Vyasa Gita) with approachable storytelling.",
     "skipIf": "You want a full multi-thousand-verse Sanskrit edition with line-by-line academic footnotes."
+  },
+  {
+    "id": "markandeya-purana-gita-press",
+    "title": "Markandeya Purana (Sankshipt, Sachitra — Gita Press)",
+    "author": "Sage Markandeya / Vedavyasa (Gita Press, Gorakhpur — Code 539)",
+    "year": 1995,
+    "cover": "covers/markandeya-purana.jpg",
+    "coverColor": "#a64d1b",
+    "category": "Scripture",
+    "difficulty": "Beginner",
+    "style": "Illustrated Purana (Hindi)",
+    "readingTime": "12–16 hours",
+    "pages": 503,
+    "publicDomain": false,
+    "tags": ["puranas", "hindu-scripture", "gita-press", "markandeya-purana", "devi-mahatmya", "durga-saptashati", "harishchandra", "dattatreya", "hindi", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Markandeya+Puran+Code+539+Gita+Press+Gorakhpur",
+    "coreThesis": "One of the oldest and most narrative-rich Mahapuranas, preserving the famous Devi Mahatmya (Durga Saptashati) alongside unforgettable moral chronicles of King Harishchandra, Queen Madalasa, and Yoga teachings of Dattatreya.",
+    "questions": [
+      "Which Purana contains the original Devi Mahatmya (Durga Saptashati)?",
+      "Where can I read the complete story of King Harishchandra and Queen Madalasa's teachings?"
+    ],
+    "keyIdeas": [
+      "Devi Mahatmya (Durga Saptashati): The celebrated 700-verse-tradition triumph of Mahakali, Mahalakshmi, and Mahasaraswati over Mahishasura and Shumbha-Nishumbha.",
+      "Harishchandra & Moral Courage: Chronicles King Harishchandra's unbreakable commitment to truth even through exile, slavery, and personal tragedy.",
+      "Madalasa & Dattatreya Yoga: Combines Queen Madalasa's Vedantic lullabies to her sons with Dattatreya's practical Yoga and detachment teachings."
+    ],
+    "bestFor": "Hindi readers wanting the authentic Gita Press Mota-Type edition (Code 539) that brings together Durga Saptashati lore, Harishchandra, and Yoga.",
+    "skipIf": "You only want the standalone Sanskrit Durga Saptashati chanting book (Gita Press publishes that separately)."
+  },
+  {
+    "id": "narada-purana-gita-press",
+    "title": "Narada Purana (Sankshipt, Sachitra — Gita Press)",
+    "author": "Sage Narada / Vedavyasa (Gita Press, Gorakhpur — Code 1183)",
+    "year": 1998,
+    "cover": "covers/narada-purana.jpg",
+    "coverColor": "#8c5419",
+    "category": "Scripture",
+    "difficulty": "Intermediate",
+    "style": "Illustrated Purana (Hindi)",
+    "readingTime": "16–22 hours",
+    "pages": 750,
+    "publicDomain": false,
+    "tags": ["puranas", "hindu-scripture", "gita-press", "narada-purana", "bhakti", "vratas", "vedangas", "tirtha", "hindi", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Narad+Puran+Code+1183+Gita+Press+Gorakhpur",
+    "coreThesis": "Spoken by Sage Narada, this encyclopedic Vaishnava Purana serves as a complete spiritual handbook—combining Bhakti devotion, Vrata and Ekadashi observances, and sacred pilgrimages with summaries of all 18 Mahapuranas and the Vedangas.",
+    "questions": [
+      "Which Purana summarizes all 18 Mahapuranas and explains Hindu fasts (Vratas) and Vedangas?",
+      "Where can I read Sage Narada's teachings on Bhakti and sacred rivers?"
+    ],
+    "keyIdeas": [
+      "Encyclopedia of Vratas & Bhakti: Details Ekadashi and seasonal fasts, daily sadhana, charity, and pure devotion to Narayana.",
+      "Vedangas & Sciences: Summarizes Shiksha (phonetics), Kalpa, Vyakarana (grammar), Nirukta, Chhandas, and Jyotisha (astronomy/astrology).",
+      "Index of the 18 Mahapuranas: Provides a rare chapter-by-chapter overview of the themes and verse counts of all eighteen Puranas."
+    ],
+    "bestFor": "Hindi readers looking for a clear Gita Press guide (Code 1183) to Bhakti, Vratas, and an overview of the entire Puranic canon.",
+    "skipIf": "You want a single continuous dramatic story rather than a structured compendium of vows, sciences, and Puranic summaries."
+  },
+  {
+    "id": "vamana-purana-gita-press",
+    "title": "Shri Vamana Purana (Sachitra — Gita Press)",
+    "author": "Sage Vedavyasa (Gita Press, Gorakhpur — Code 1432)",
+    "year": 1998,
+    "cover": "covers/vamana-purana.jpg",
+    "coverColor": "#753d16",
+    "category": "Scripture",
+    "difficulty": "Beginner",
+    "style": "Illustrated Purana (Sanskrit + Hindi)",
+    "readingTime": "10–14 hours",
+    "pages": 460,
+    "publicDomain": false,
+    "tags": ["puranas", "hindu-scripture", "gita-press", "vamana-purana", "vamana-avatar", "king-bali", "kurukshetra", "saraswati", "hindi", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Vamana+Puran+Code+1432+Gita+Press+Gorakhpur",
+    "coreThesis": "Centered on Lord Vishnu's Vamana (Dwarf) Avatar and His famous three-step humbling of the noble demon-king Bali, the Vamana Purana weaves together Prahlada's devotion, Shiva-Parvati narratives, and the sacred geography of Kurukshetra and the Saraswati.",
+    "questions": [
+      "Where can I read the complete story of Lord Vamana and King Bali's three steps?",
+      "Which Purana describes the sanctity of Kurukshetra and the ancient Saraswati river?"
+    ],
+    "keyIdeas": [
+      "Vamana & King Bali: Explores humility, charity, and cosmic balance through Bali's yajna and Vishnu's Trivikrama (three-stride) form.",
+      "Kurukshetra & Saraswati Mahatmya: Preserves rich geographical and spiritual accounts of the Kurukshetra region and the ancient Saraswati.",
+      "Shaiva–Vaishnava Harmony: Includes Prahlada's pilgrimage, Daksha's sacrifice, and Katyayani/Durga's triumphs."
+    ],
+    "bestFor": "Readers wanting a balanced, illustrated Sanskrit-Hindi Gita Press Purana (Code 1432) that isn't overwhelmingly long.",
+    "skipIf": "You are looking for an English-only translation (check the Motilal Banarsidass AITM series instead)."
+  },
+  {
+    "id": "padma-purana-gita-press",
+    "title": "Padma Purana (Sankshipt — Gita Press)",
+    "author": "Sage Vedavyasa (Ed. Jayadayal Goyandka, Gita Press — Code 44)",
+    "year": 1985,
+    "cover": "covers/padma-purana.jpg",
+    "coverColor": "#6e5c3b",
+    "category": "Scripture",
+    "difficulty": "Intermediate",
+    "style": "Classical Purana (Hindi)",
+    "readingTime": "20–26 hours",
+    "pages": 820,
+    "publicDomain": false,
+    "tags": ["puranas", "hindu-scripture", "gita-press", "padma-purana", "tulsi", "kartik", "bhagavad-gita-mahatmya", "bhakti", "hindi", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Padma+Puran+Code+44+Gita+Press+Gorakhpur",
+    "coreThesis": "Named after the cosmic lotus from which Brahma emerged, the Padma Purana spans Srishti, Bhumi, Svarga, Brahma, Patala, and Uttara Khandas—celebrating Tulsi and Shaligram worship, Kartik month, and the famous Gita Mahatmya stories for every chapter of the Bhagavad Gita.",
+    "questions": [
+      "Which Purana explains the spiritual glory (Mahatmya) of every chapter of the Bhagavad Gita?",
+      "Where can I read about Tulsi worship, Shaligram, and the sacred Kartik month?"
+    ],
+    "keyIdeas": [
+      "Six-Khanda Architecture: Moves systematically across Srishti, Bhumi, Svarga, Brahma, Patala, and Uttara Khandas.",
+      "Gita Mahatmya & Bhakti: Contains the beloved chapter-by-chapter stories illustrating the transformative power of the Bhagavad Gita.",
+      "Tulsi, Shaligram & Kartik: Explains the symbolism and devotional practices surrounding Tulsi, Shaligram, and Rama-Krishna narratives."
+    ],
+    "bestFor": "Bhakti readers and Bhagavad Gita students wanting Jayadayal Goyandka's trusted Gita Press condensed Hindi edition (Code 44).",
+    "skipIf": "You want the massive 55,000-verse unabridged Sanskrit original—this edition condenses it into readable Hindi."
+  },
+  {
+    "id": "skanda-purana-gita-press",
+    "title": "Skanda Purana (Sankshipt — Gita Press)",
+    "author": "Sage Vedavyasa (Gita Press, Gorakhpur — Code 279)",
+    "year": 1995,
+    "cover": "covers/skanda-purana.jpg",
+    "coverColor": "#9c4014",
+    "category": "Scripture",
+    "difficulty": "Intermediate",
+    "style": "Illustrated Purana (Hindi)",
+    "readingTime": "24–32 hours",
+    "pages": 1100,
+    "publicDomain": false,
+    "tags": ["puranas", "hindu-scripture", "gita-press", "skanda-purana", "kartikeya", "kashi-khanda", "tirtha", "shiva", "hindi", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Skanda+Puran+Code+279+Gita+Press+Gorakhpur",
+    "coreThesis": "The largest of all eighteen Mahapuranas, centered on Lord Kartikeya (Skanda) and Shiva while serving as India's grandest sacred atlas—mapping Kashi, Kedara, Avanti (Ujjain), Rameswaram, and temple pilgrimage traditions.",
+    "questions": [
+      "Which is the largest of the 18 Mahapuranas, and where is the Kashi Khanda found?",
+      "Where can I read the complete pilgrimage lore of Kashi, Kedarnath, and Ujjain?"
+    ],
+    "keyIdeas": [
+      "Kashi, Kedara & Avanti Khandas: Chronicles the spiritual geography, rivers, and living temple traditions of Varanasi, Kedarnath, and Ujjain.",
+      "Kartikeya & Shaiva Lore: Narrates the birth and heroism of Skanda (Murugan), Shiva's cosmic lilas, and Satyanarayana Vrata Katha.",
+      "Vratas, Ethics & Advaita: Blends festival and pilgrimage guidance with philosophical reflections on non-duality and liberation."
+    ],
+    "bestFor": "Pilgrims, history lovers, and Hindi readers wanting the single-volume Gita Press Sankshipt condensation (Code 279) of India's largest Purana.",
+    "skipIf": "You want the unabridged 81,000-verse multi-volume Sanskrit-English translation (which spans 20+ volumes in the Motilal Banarsidass edition)."
   }
 ]
