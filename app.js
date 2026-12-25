@@ -2,6 +2,7 @@ let allBooks = [];
 let reviewsByBook = {};
 let activeCategory = "All";
 let activeDifficulty = "All";
+let activeIdeasCategory = "None";
 let activeQuestion = "";
 let activeTag = "";
 let searchQuery = "";
@@ -139,6 +140,16 @@ function setupListeners() {
         const j = Math.floor(Math.random() * (i + 1));
         [allBooks[i], allBooks[j]] = [allBooks[j], allBooks[i]];
       }
+      renderBooks();
+    });
+  }
+
+  const ideasSelect = document.getElementById("ideasCategorySelect");
+  if (ideasSelect) {
+    ideasSelect.addEventListener("change", (e) => {
+      activeIdeasCategory = e.target.value;
+      activeQuestion = "";
+      buildQuestionPills();
       renderBooks();
     });
   }
@@ -302,10 +313,22 @@ async function loadAllReviews() {
 }
 
 function buildQuestionPills() {
+  if (activeIdeasCategory === "None") {
+    questionPills.innerHTML = `<span class="muted" style="font-size:0.83rem;">Select a topic from the dropdown above to explore questions.</span>`;
+    return;
+  }
+
   const uniqueQuestions = [];
-  allBooks.forEach((b) => (b.questions || []).forEach((q) => {
-    if (!uniqueQuestions.includes(q)) uniqueQuestions.push(q);
-  }));
+  allBooks
+    .filter((b) => b.category === activeIdeasCategory)
+    .forEach((b) => (b.questions || []).forEach((q) => {
+      if (!uniqueQuestions.includes(q)) uniqueQuestions.push(q);
+    }));
+
+  if (uniqueQuestions.length === 0) {
+    questionPills.innerHTML = `<span class="muted" style="font-size:0.83rem;">No questions added for ${escapeHtml(activeIdeasCategory)} yet.</span>`;
+    return;
+  }
 
   questionPills.innerHTML = uniqueQuestions
     .map((q) => `<button class="q-pill" data-q="${escapeHtml(q)}">${escapeHtml(q)}</button>`)
@@ -332,7 +355,7 @@ function buildTagCloud() {
   allBooks.forEach((b) => (b.tags || []).forEach((t) => {
     counts[t] = (counts[t] || 0) + 1;
   }));
-  const tags = Object.keys(counts).sort((a, b) => counts[b] - counts[a]);
+  const tags = Object.keys(counts).sort((a, b) => a.localeCompare(b));
   tagCloud.innerHTML = tags
     .map((t) => `<button class="tag-chip" data-tag="${escapeHtml(t)}">#${escapeHtml(t)}</button>`)
     .join("");
@@ -353,11 +376,15 @@ function selectTag(tag) {
 function resetAllFilters() {
   activeCategory = "All";
   activeDifficulty = "All";
+  activeIdeasCategory = "None";
   activeQuestion = "";
   activeTag = "";
   searchQuery = "";
   searchInput.value = "";
   difficultyFilter.value = "All";
+  const ideasSelect = document.getElementById("ideasCategorySelect");
+  if (ideasSelect) ideasSelect.value = "None";
+  buildQuestionPills();
   document.querySelectorAll("#categoryTabs .tab").forEach((b) => b.classList.toggle("active", b.dataset.cat === "All"));
   questionPills.querySelectorAll(".q-pill").forEach((p) => p.classList.remove("active"));
   tagCloud.querySelectorAll(".tag-chip").forEach((c) => c.classList.remove("active"));

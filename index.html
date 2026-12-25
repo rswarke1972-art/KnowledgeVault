@@ -46,9 +46,24 @@
 
     <!-- EXPLORE IDEAS (QUESTION-FIRST DISCOVERY) -->
     <section class="explore-ideas">
-      <div class="section-head">
-        <h3>💡 Explore Ideas</h3>
-        <span class="muted">Click a question to see the best books that answer it</span>
+      <div class="section-head" style="justify-content: space-between;">
+        <div style="display:flex; flex-wrap:wrap; align-items:baseline; gap:10px;">
+          <h3>💡 Explore Ideas</h3>
+          <span class="muted">Pick a topic to see questions readers ask</span>
+        </div>
+        <div class="ideas-cat-select-wrap">
+          <label for="ideasCategorySelect" class="muted">Topic:</label>
+          <select id="ideasCategorySelect">
+            <option value="None" selected>None (Select a topic)</option>
+            <option value="Psychology">Psychology</option>
+            <option value="Philosophy">Philosophy</option>
+            <option value="Scripture">Scripture</option>
+            <option value="Self Help">Self Help</option>
+            <option value="Fiction">Fiction</option>
+            <option value="Science">Science</option>
+            <option value="History">History</option>
+          </select>
+        </div>
       </div>
       <div id="questionPills" class="question-pills"></div>
       <div id="activeQuestionBanner" class="question-banner" style="display: none;"></div>
