@@ -418,5 +418,33 @@
     ],
     "bestFor": "Serious readers and Hindi/Sanskrit students wanting Dwarka Prasad Mishra Shastri's full Chowkhamba translation covering both Purvabhaga and Uttarabhaga.",
     "skipIf": "You want a lighter introductory read on Shiva stories (start with Shiva Mahapurana Pratham Khand if you prefer narrative storytelling over dense ritual and Yoga manuals)."
+  },
+  {
+    "id": "kurma-purana-gita-press",
+    "title": "Kurma Purana (Sankshipt, Sachitra — Gita Press)",
+    "author": "Sage Vedavyasa (Gita Press, Gorakhpur)",
+    "year": 1995,
+    "cover": "covers/kurma-purana.jpg",
+    "coverColor": "#1e443b",
+    "category": "Scripture",
+    "difficulty": "Beginner",
+    "style": "Illustrated Purana (Hindi)",
+    "readingTime": "6–8 hours",
+    "pages": 170,
+    "publicDomain": false,
+    "tags": ["puranas", "hindu-scripture", "gita-press", "kurma-purana", "ishvara-gita", "vyasa-gita", "advaita", "yoga", "tirtha", "hindi", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Kurma+Puran+Gita+Press+Gorakhpur",
+    "coreThesis": "Spoken by Lord Vishnu in His Kurma (Tortoise) Avatar to King Indradyumna and the sages, the Kurma Purana uniquely bridges Vaishnava devotion and Shaiva Advaita—housing both the Ishvara Gita (spoken by Lord Shiva) and the Vyasa Gita.",
+    "questions": [
+      "Where do the Ishvara Gita and Vyasa Gita appear in Hindu scripture?",
+      "Which Purana treats Vishnu and Shiva as non-dual while teaching Yoga and Kashi/Prayaga pilgrimage?"
+    ],
+    "keyIdeas": [
+      "Kurma Avatar & Indradyumna Frame: Lord Vishnu as Kurma imparts creation, cosmology, Solar and Lunar lineages, and sacred Kashi/Prayaga geography to King Indradyumna.",
+      "Ishvara Gita (Uttara-bhaga): A revered Advaita-Yoga discourse spoken directly by Lord Shiva on Brahman, Prakriti-Purusha, meditation, and the non-duality of Shiva and Vishnu.",
+      "Vyasa Gita & Dharma: Sage Vyasa's practical teachings on ashrama duties, Karma Yoga, mental discipline, and detachment leading to Moksha."
+    ],
+    "bestFor": "Beginners and Hindi readers wanting an illustrated, concise Gita Press Purana that unites philosophy (Ishvara Gita & Vyasa Gita) with approachable storytelling.",
+    "skipIf": "You want a full multi-thousand-verse Sanskrit edition with line-by-line academic footnotes."
   }
 ]
