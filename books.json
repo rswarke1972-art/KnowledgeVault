@@ -12,7 +12,18 @@
     "readingTime": "12–16 hours",
     "pages": 434,
     "publicDomain": false,
-    "tags": ["puranas", "hindu-scripture", "gita-press", "mythology", "tirtha", "sankhya-yoga", "krishna-lila", "karma", "hindi", "classics"],
+    "tags": [
+      "puranas",
+      "hindu-scripture",
+      "gita-press",
+      "mythology",
+      "tirtha",
+      "sankhya-yoga",
+      "krishna-lila",
+      "karma",
+      "hindi",
+      "classics"
+    ],
     "buyUrl": "https://www.amazon.in/s?k=Brahma+Purana+Gita+Press+Gorakhpur",
     "coreThesis": "One of the eighteen Mahapuranas (often called the Adi Purana), weaving cosmic creation, royal lineages, sacred pilgrimage geography, Sri Krishna's lilas, and Sankhya-Yoga ethics into a single devotional and moral guide.",
     "questions": [
@@ -40,7 +51,19 @@
     "readingTime": "16–20 hours",
     "pages": 549,
     "publicDomain": false,
-    "tags": ["puranas", "hindu-scripture", "gita-press", "vishnu", "prahlada", "dhruva", "krishna-lila", "advaita", "cosmology", "hindi", "classics"],
+    "tags": [
+      "puranas",
+      "hindu-scripture",
+      "gita-press",
+      "vishnu",
+      "prahlada",
+      "dhruva",
+      "krishna-lila",
+      "advaita",
+      "cosmology",
+      "hindi",
+      "classics"
+    ],
     "buyUrl": "https://www.amazon.in/s?k=Shri+Vishnu+Puran+Code+0048+Gita+Press+Gorakhpur",
     "coreThesis": "Narrated by Sage Parashara across six Amshas, the Vishnu Purana unites devotional narratives (Dhruva, Prahlada, and Sri Krishna) with Advaita philosophy, Vedic history, cosmic geography, and householder dharma.",
     "questions": [
@@ -68,7 +91,18 @@
     "readingTime": "18–24 hours",
     "pages": 720,
     "publicDomain": false,
-    "tags": ["puranas", "hindu-scripture", "gita-press", "shiva", "rudra-samhita", "rudraksha", "panchakshara", "parvati", "hindi", "classics"],
+    "tags": [
+      "puranas",
+      "hindu-scripture",
+      "gita-press",
+      "shiva",
+      "rudra-samhita",
+      "rudraksha",
+      "panchakshara",
+      "parvati",
+      "hindi",
+      "classics"
+    ],
     "buyUrl": "https://www.amazon.in/s?k=Shiv+Mahapuran+Code+2223+Gita+Press+Gorakhpur",
     "coreThesis": "The first volume (Poorvardh) of the unabridged Gita Press Shiva Mahapurana, uniting the Vidyeshvara Samhita's practical Shaiva worship (Pranava, Panchakshara, Rudraksha, and Parthiva Linga) with the five narrative khands of the Rudra Samhita.",
     "questions": [
@@ -96,7 +130,18 @@
     "readingTime": "18–22 hours",
     "pages": 626,
     "publicDomain": false,
-    "tags": ["puranas", "hindu-scripture", "gita-press", "shiva", "jyotirlinga", "kotirudra-samhita", "kailasa-samhita", "moksha", "hindi", "classics"],
+    "tags": [
+      "puranas",
+      "hindu-scripture",
+      "gita-press",
+      "shiva",
+      "jyotirlinga",
+      "kotirudra-samhita",
+      "kailasa-samhita",
+      "moksha",
+      "hindi",
+      "classics"
+    ],
     "buyUrl": "https://www.amazon.in/s?k=Shiv+Mahapuran+Code+2224+Gita+Press+Gorakhpur",
     "coreThesis": "The concluding half (Uttarardh) of the unabridged Gita Press Shiva Mahapurana, moving from Shiva's avatars and the sacred origins of the 12 Jyotirlingas into deep Advaita, Pasupata Yoga, and Moksha philosophy.",
     "questions": [
@@ -124,7 +169,18 @@
     "readingTime": "14–18 hours",
     "pages": 480,
     "publicDomain": false,
-    "tags": ["puranas", "hindu-scripture", "brahmanda-purana", "lalitopakhyana", "lalita-sahasranama", "shaktism", "parashurama", "pralaya", "hindi", "classics"],
+    "tags": [
+      "puranas",
+      "hindu-scripture",
+      "brahmanda-purana",
+      "lalitopakhyana",
+      "lalita-sahasranama",
+      "shaktism",
+      "parashurama",
+      "pralaya",
+      "hindi",
+      "classics"
+    ],
     "buyUrl": "https://www.amazon.in/s?k=Brahmanda+Purana+Hindi+Part+2",
     "coreThesis": "The concluding half (Dwitiya Khand) of the Brahmanda Mahapurana, uniting the Parashurama chronicles and cosmic dissolution (Upasamhara Pada) with the revered Lalitopakhyana—the dialogue of Agastya and Hayagriva revealing the Sri Chakra, Lalita Sahasranama, and Lalita Trishati.",
     "questions": [
@@ -138,5 +194,33 @@
     ],
     "bestFor": "Shakta/Sri Vidya devotees, Hindi readers, and anyone wanting the scriptural context behind the Lalita Sahasranama and Lalita Trishati.",
     "skipIf": "You are looking for Part 1's primary cosmic-egg creation chapters (Prakriya & Anushanga Padas—start with Pratham Khand first)."
+  },
+  {
+    "id": "brahmanda-purana-pratham-khand",
+    "title": "Brahmanda Purana (Pratham Khand)",
+    "author": "Sage Vedavyasa (Hindi Edition)",
+    "year": 2005,
+    "cover": "https://archive.org/services/img/HindiBookBrahamandPuranI",
+    "coverColor": "#5c2740",
+    "category": "Scripture",
+    "difficulty": "Intermediate",
+    "style": "Classical Purana (Hindi)",
+    "readingTime": "14–18 hours",
+    "pages": 460,
+    "publicDomain": false,
+    "tags": ["puranas", "hindu-scripture", "brahmanda-purana", "cosmology", "yugas", "manvantara", "geography", "hindi", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Brahmanda+Purana+Hindi+Part+1",
+    "coreThesis": "The opening half (Pratham Khand) of the Brahmanda Mahapurana, laying out the Prakriya and Anushanga Padas—from the emergence of the Golden Cosmic Egg (Brahmanda) and the 14 realms to ancient geography, planetary motion, Yuga cycles, and Rishi lineages.",
+    "questions": [
+      "Which Purana gives a detailed account of the Cosmic Egg (Brahmanda), the 14 worlds, and Yuga time cycles?",
+      "Where can I read about Puranic sacred geography (Jambudvipa, Bharatavarsha) and Manvantaras?"
+    ],
+    "keyIdeas": [
+      "Prakriya Pada (Primary Creation): Opens in Naimisharanya with Suta explaining how the unmanifest (Avyakta) evolves through Tattvas into the Golden Cosmic Egg (Brahmanda), Hiranyagarbha, and the 14 worlds.",
+      "Anushanga Pada (Geography & Astronomy): Maps Bhuvanakosha (Jambudvipa, Bharatavarsha, sacred rivers, and mountain ranges) alongside movements of the sun, moon, and constellations.",
+      "Cosmic Time & Lineages: Explains the four Yugas, Manvantara cycles, Rishi and Pitri genealogies, and key episodes such as Daksha's yajna and Shiva becoming Neelakantha."
+    ],
+    "bestFor": "Hindi readers starting the Brahmanda Purana from the beginning who want Puranic cosmology, sacred geography, and time cycles before diving into Part 2.",
+    "skipIf": "You are specifically looking for the Lalita Sahasranama and Lalitopakhyana (those appear in Dwitiya Khand)."
   }
 ]
