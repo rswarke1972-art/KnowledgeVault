@@ -132,6 +132,17 @@ function setupListeners() {
     renderBooks();
   });
 
+  const shuffleBtn = document.getElementById("shuffleBtn");
+  if (shuffleBtn) {
+    shuffleBtn.addEventListener("click", () => {
+      for (let i = allBooks.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [allBooks[i], allBooks[j]] = [allBooks[j], allBooks[i]];
+      }
+      renderBooks();
+    });
+  }
+
   clearFiltersBtn.addEventListener("click", resetAllFilters);
 
   document.getElementById("closeBookModal").addEventListener("click", () => {
