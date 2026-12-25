@@ -222,5 +222,33 @@
     ],
     "bestFor": "Hindi readers starting the Brahmanda Purana from the beginning who want Puranic cosmology, sacred geography, and time cycles before diving into Part 2.",
     "skipIf": "You are specifically looking for the Lalita Sahasranama and Lalitopakhyana (those appear in Dwitiya Khand)."
+  },
+  {
+    "id": "garuda-purana-original",
+    "title": "Garuda Purana (Sankshipt / Original)",
+    "author": "Sage Vedavyasa (Gita Press, Gorakhpur)",
+    "year": 1995,
+    "cover": "covers/garuda-purana.jpg",
+    "coverColor": "#3e2b20",
+    "category": "Scripture",
+    "difficulty": "Intermediate",
+    "style": "Classical Purana (Hindi)",
+    "readingTime": "16–20 hours",
+    "pages": 638,
+    "publicDomain": false,
+    "tags": ["puranas", "hindu-scripture", "gita-press", "garuda-purana", "afterlife", "karma", "shraddha", "preta-kalpa", "ethics", "hindi", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Garud+Puran+Code+1189+Gita+Press+Gorakhpur",
+    "coreThesis": "Framed as a direct dialogue between Lord Vishnu and Garuda, the Garuda Purana pairs practical earthly wisdom (Achara Khanda: ethics, Ayurveda, gems, and daily dharma) with the Preta Kalpa's unflinching account of death, karma-phala, the soul's journey, and ancestral rites.",
+    "questions": [
+      "What does Hindu scripture say happens to the soul after death, and why are Shraddha rites performed?",
+      "Which Purana combines afterlife teachings (Preta Kalpa) with practical ethics, Ayurveda, and Nitisara?"
+    ],
+    "keyIdeas": [
+      "Achara Khanda (Righteous Living & Sciences): Covers creation, daily dharma, vratas, charity, Nitisara (moral and political ethics), plus classical summaries of Ayurveda, gemology, and Jyotish.",
+      "Preta Kalpa (Death & Karma-Phala): Explains the subtle body's departure at death, Yama-marga, descriptions of Narakas, and how earthly actions shape future rebirths.",
+      "Shraddha & Ancestral Liberation: Details funeral rites, Pind Daan, Gaya Shraddha, and acts of compassion performed to bring peace and liberation to departed ancestors."
+    ],
+    "bestFor": "Readers seeking a clear, traditional Hindi edition that goes beyond fear-based myths to show both the ethical/scientific Achara chapters and the complete Preta Kalpa teachings.",
+    "skipIf": "You only want the short 16-chapter funeral condensation (look for Garud Puran Sarodhaar Code 1416) or prefer an English scholarly translation (like M.N. Dutt)."
   }
 ]
