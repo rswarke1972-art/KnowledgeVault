@@ -1398,5 +1398,117 @@
     ],
     "bestFor": "Readers interested in mind-body health, stress biology, and accessible epigenetics concepts.",
     "skipIf": "You want a strictly peer-reviewed molecular biology textbook—Lipton blends real cell biology with speculative quantum/spiritual claims."
+  },
+  {
+    "id": "rigveda-ganga-sahay-sharma",
+    "title": "Rigveda Hindi Edition (Sanskrit Sahitya Prakashan)",
+    "author": "Vedic Rishis / Tr. Dr. Ganga Sahay Sharma & Dr. Rekha Vyas",
+    "year": 2005,
+    "cover": "covers/rigveda-ganga-sahay.jpg",
+    "coverColor": "#cc5514",
+    "category": "Scripture",
+    "difficulty": "Intermediate",
+    "style": "Sanskrit + Hindi Translation",
+    "readingTime": "35–45 hours",
+    "pages": 1853,
+    "publicDomain": false,
+    "tags": ["vedas", "rigveda", "hindu-scripture", "shruti", "hindi", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Rigveda+Hindi+Ganga+Sahay+Sharma",
+    "coreThesis": "A complete, accessible Hindi translation of all 10 Mandalas of the Rigveda—bringing the earliest Vedic hymns, devata invocations, and philosophical suktas into modern Hindi without heavy scholastic polemics.",
+    "questions": [
+      "Which complete Hindi edition of the Rigveda is easiest to read from Mandala 1 to 10?",
+      "How does Dr. Ganga Sahay Sharma's Rigveda compare to Maharshi Dayananda's Bhashya?"
+    ],
+    "keyIdeas": [
+      "All 10 Mandalas in Clear Hindi: Presents the complete Rigveda Samhita with smooth, modern Hindi prose.",
+      "Balanced Traditional Rendering: Focuses on direct clarity rather than lengthy grammatical debates.",
+      "Companion to Atharvaveda Hindi Edition: Matches the same accessible series format as Dr. Ganga Sahay Sharma's Atharvaveda."
+    ],
+    "bestFor": "Hindi readers who want a complete, straightforward Rigveda translation without wading through 4,000+ pages of grammatical commentary.",
+    "skipIf": "You specifically want Maharshi Dayananda's Arya Samaj Bhashya or Sayana's classical ritual commentary."
+  },
+  {
+    "id": "rigveda-bhashya-dayananda-saraswati",
+    "title": "Rigveda Bhashyam (Arya Pratinidhi Sabha / Dayananda Sansthan)",
+    "author": "Maharshi Dayananda Saraswati (Arya Pratinidhi Sabha)",
+    "year": 1880,
+    "cover": "https://archive.org/services/img/rigveda-bhasyam-maharshi-dayanand",
+    "coverColor": "#8c4a1c",
+    "category": "Scripture",
+    "difficulty": "Dense",
+    "style": "Vedic Bhashya (Sanskrit + Hindi)",
+    "readingTime": "60+ hours",
+    "pages": 4448,
+    "publicDomain": true,
+    "tags": ["vedas", "rigveda", "hindu-scripture", "shruti", "dayananda-tradition", "bhashya", "hindi", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Rigveda+Bhashya+Dayananda+Saraswati",
+    "coreThesis": "Maharshi Dayananda Saraswati's landmark commentary on the Rigveda, interpreting Vedic mantras through Nirukta etymology and monotheistic Vedic principles—emphasizing ethics, natural science, and rational dharma over Puranic mythology.",
+    "questions": [
+      "How does Maharshi Dayananda Saraswati interpret the Rigveda differently from Sayana and Western scholars?",
+      "Where can I find the complete Hindi-Sanskrit Rigveda Bhashyam of Arya Samaj?"
+    ],
+    "keyIdeas": [
+      "Yaugika (Etymological) Interpretation: Reads deity names like Agni, Indra, and Mitra as attributes of the One Supreme God or natural forces rather than polytheistic myths.",
+      "Padartha, Bhavartha & Anvaya: Breaks every mantra down word-by-word in both Sanskrit and Hindi.",
+      "Foundation of Vedic Revival: Forms the core scriptural commentary of the Arya Samaj movement."
+    ],
+    "bestFor": "Students of Vedic philosophy and Arya Samaj tradition wanting Maharshi Dayananda's exhaustive word-by-word Bhashya.",
+    "skipIf": "You want a quick introductory read or strictly Western academic philology (choose Jamison & Brereton OUP for academic philology)."
+  },
+  {
+    "id": "atharvaveda-bhashya-dayananda-saraswati",
+    "title": "Atharvaveda Bhashyam (Arya Pratinidhi Sabha / Dayananda Sansthan)",
+    "author": "Maharshi Dayananda Saraswati / Vedic Scholars (Arya Pratinidhi Sabha)",
+    "year": 1900,
+    "cover": "https://archive.org/services/img/AtharvavedaBhashya",
+    "coverColor": "#7a3b18",
+    "category": "Scripture",
+    "difficulty": "Dense",
+    "style": "Vedic Bhashya (Sanskrit + Hindi)",
+    "readingTime": "45–60 hours",
+    "pages": 2428,
+    "publicDomain": true,
+    "tags": ["vedas", "atharvaveda", "hindu-scripture", "shruti", "dayananda-tradition", "ayurveda", "bhashya", "hindi", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Atharvaveda+Bhashya+Dayananda+Saraswati",
+    "coreThesis": "The complete Arya Samaj tradition Sanskrit-Hindi commentary on all 20 Kandas of the Atharvaveda—interpreting healing hymns, governance, and metaphysical suktas through Nirukta grammar and rational ethical dharma.",
+    "questions": [
+      "Where can I study the Atharvaveda with full Sanskrit-Hindi word-by-word commentary?",
+      "How does the Aarsh tradition explain the healing and protective mantras of the Atharvaveda?"
+    ],
+    "keyIdeas": [
+      "All 20 Kandas Commented: Covers nearly 6,000 mantras with Pada-patha, Padartha, and Bhavartha.",
+      "Rationalist Approach to Healing & Polity: Reads Atharvavedic hymns as practical Ayurveda, civic governance, and spiritual discipline rather than superstition.",
+      "Companion to Rigveda & Yajurveda Bhashyas: Completes the four-Veda Dayananda commentary tradition."
+    ],
+    "bestFor": "Dedicated Hindi/Sanskrit readers wanting deep grammatical and philosophical commentary on the Atharvaveda.",
+    "skipIf": "You want a lighter, readable Hindi translation (choose Dr. Ganga Sahay Sharma's Atharvaveda edition instead)."
+  },
+  {
+    "id": "rigveda-vishva-bandhu-vvri",
+    "title": "Rigveda with Padapatha & Four Commentaries (VVRI Critical Edition)",
+    "author": "Ed. Acharya Vishva Bandhu (Vishveshvaranand Vedic Research Institute)",
+    "year": 1965,
+    "cover": "",
+    "coverColor": "#1f3a52",
+    "category": "Scripture",
+    "difficulty": "Dense",
+    "style": "Critical Sanskrit Apparatus (7-Volume Set)",
+    "readingTime": "80+ hours",
+    "pages": 3887,
+    "publicDomain": true,
+    "tags": ["vedas", "rigveda", "hindu-scripture", "shruti", "sanskrit-studies", "bhashya", "vvri-hoshiarpur", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Rigveda+Vishva+Bandhu+VVRI+Hoshiarpur",
+    "coreThesis": "One of the greatest monuments of 20th-century Indian Vedic scholarship—Acharya Vishva Bandhu's 7-part critical edition uniting the Rigveda Samhita and Padapatha with four classical Sanskrit commentaries (Skandasvamin, Udgitha, Venkata-Madhava, and Mudgala).",
+    "questions": [
+      "What is the best critical Sanskrit edition of the Rigveda with classical commentaries?",
+      "Where can scholars compare Skandasvamin, Venkata-Madhava, and Mudgala's Rigveda commentaries side by side?"
+    ],
+    "keyIdeas": [
+      "Four Classical Commentaries Together: Lets researchers compare pre-Sayana and Sayana-tradition commentaries on the exact same verse.",
+      "Complete Padapatha & Accent Marks: Preserves traditional Svara (accent) notation and word-by-word Padapatha.",
+      "7-Part Hoshiarpur Monument: Published between 1963 and 1965 by VVRI Hoshiarpur across nearly 3,900 pages."
+    ],
+    "bestFor": "Sanskrit scholars, Vedic researchers, and university libraries seeking the definitive multi-commentary critical edition.",
+    "skipIf": "You do not read Sanskrit—there is no Hindi or English translation in this purely Sanskrit critical edition."
   }
 ]
