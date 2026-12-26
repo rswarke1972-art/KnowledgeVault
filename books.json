@@ -1034,5 +1034,117 @@
     ],
     "bestFor": "Sanskrit scholars, researchers, and advanced Vedanta/Yoga students exploring beyond the main 10 Upanishads.",
     "skipIf": "You don't read Sanskrit and want a beginner Hindi or English translation (start with Ishadi Nau Upanishad or Upanishad Prakash)."
+  },
+  {
+    "id": "shri-ramcharitmanas-gita-press",
+    "title": "Shri Ramcharitmanas (Satik, Mota Type — Gita Press)",
+    "author": "Goswami Tulsidas / Tika: Hanuman Prasad Poddar (Gita Press — Code 81)",
+    "year": 1938,
+    "cover": "covers/ramcharitmanas.jpg",
+    "coverColor": "#a81c1c",
+    "category": "Scripture",
+    "difficulty": "Beginner",
+    "style": "Awadhi Poetry + Hindi Commentary",
+    "readingTime": "24–32 hours",
+    "pages": 980,
+    "publicDomain": false,
+    "tags": ["itihasa", "ramayana", "ramcharitmanas", "gita-press", "tulsidas", "bhakti", "dharma", "hanuman", "hindi", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Shri+Ramcharitmanas+Code+81+Gita+Press+Gorakhpur",
+    "coreThesis": "Goswami Tulsidas's beloved Awadhi masterpiece—reimagining the Ramayana through pure Bhakti, poetic chaupais and dohas, and Hanuman Prasad Poddar's crystal-clear Hindi commentary across all seven Kandas.",
+    "questions": [
+      "How does Valmiki Ramayana differ from Ramcharitmanas in style and detail?",
+      "Which edition of Ramcharitmanas is easiest for daily family reading in Hindi?"
+    ],
+    "keyIdeas": [
+      "Bhakti Over Mere Scholarship: Frames Sri Rama not just as an ideal king, but as compassionate Supreme Reality accessible through love and surrender.",
+      "Seven Kandas in Awadhi Verse: Flows through Bala, Ayodhya, Aranya, Kishkindha, Sundara, Lanka, and Uttara Kanda with iconic chaupais and dohas.",
+      "Hanuman Prasad Poddar's Tika: Paired with large Mota-Type print and simple word-for-word Hindi meaning for effortless daily recitation."
+    ],
+    "bestFor": "Families, beginners, and Hindi readers wanting the gold-standard Gita Press Mota-Type edition (Code 81) for daily parayana and reflection.",
+    "skipIf": "You want Maharshi Valmiki's original Sanskrit historical epic without devotional retelling (read Valmiki Ramayana Code 77 instead)."
+  },
+  {
+    "id": "vedanta-darshan-brahma-sutra-gita-press",
+    "title": "Vedanta-Darshan: Brahma Sutra (Gita Press — Code 65)",
+    "author": "Maharshi Vedavyasa / Badarayana (Gita Press, Gorakhpur — Code 65)",
+    "year": 1990,
+    "cover": "covers/brahma-sutra-gita-press.jpg",
+    "coverColor": "#b87a24",
+    "category": "Philosophy",
+    "difficulty": "Dense",
+    "style": "Vedanta Sutras (Sanskrit + Hindi)",
+    "readingTime": "14–18 hours",
+    "pages": 486,
+    "publicDomain": false,
+    "tags": ["vedanta", "brahma-sutra", "philosophy", "gita-press", "advaita", "shad-darshana", "hindi", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Vedant+Darshan+Brahma+Sutra+Code+65+Gita+Press",
+    "coreThesis": "One of the three pillars of Vedanta (Prasthana-Trayi alongside the Upanishads and Bhagavad Gita), systematizing the Upanishads' diverse teachings into 555 concise aphorisms (sutras) on Brahman, the universe, and liberation.",
+    "questions": [
+      "What are the three foundational texts (Prasthana-Trayi) of Vedanta philosophy?",
+      "Where should I read the Brahma Sutras in Hindi with clear explanation?"
+    ],
+    "keyIdeas": [
+      "Samanvaya (Harmonizing the Upanishads): Shows that seemingly scattered Upanishadic passages point consistently to one Ultimate Reality (Brahman).",
+      "Logical Defense Against Rival Schools: Refutes purely materialist or dualist objections through disciplined philosophical reasoning.",
+      "Four Adhyayas: Progresses from the nature of Brahman and non-contradiction to sadhana (spiritual practice) and the fruit of liberation."
+    ],
+    "bestFor": "Students of Indian philosophy (Shad-Darshanas) who have read the Bhagavad Gita and Upanishads and want the logical backbone of Vedanta in Hindi.",
+    "skipIf": "You are new to Vedanta—sutras are ultra-compressed; read Ishadi Nau Upanishad (Code 66) or the Bhagavad Gita first."
+  },
+  {
+    "id": "ashtavakra-gita-hindi",
+    "title": "Ashtavakra Gita (Hindi Commentary Edition)",
+    "author": "Sage Ashtavakra (Hindi Edition)",
+    "year": 2005,
+    "cover": "covers/ashtavakra-gita.jpg",
+    "coverColor": "#8c5a1b",
+    "category": "Philosophy",
+    "difficulty": "Intermediate",
+    "style": "Non-Dual Dialogue (Sanskrit + Hindi)",
+    "readingTime": "6–9 hours",
+    "pages": 322,
+    "publicDomain": false,
+    "tags": ["advaita", "ashtavakra-gita", "non-duality", "consciousness", "philosophy", "freedom", "hindi", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Ashtavakra+Gita+Hindi",
+    "coreThesis": "The most radical, uncompromising Advaita dialogue ever written—between the physically crooked child-sage Ashtavakra and King Janaka—declaring that you are already pure awareness, free right now without waiting for gradual steps.",
+    "questions": [
+      "What is the most direct, radical book on Advaita and instant inner freedom?",
+      "How does the Ashtavakra Gita differ from the Bhagavad Gita?"
+    ],
+    "keyIdeas": [
+      "Instant Recognition vs. Gradual Effort: Unlike step-by-step yoga manuals, Ashtavakra tells Janaka that bondage itself is only the belief that you are bound.",
+      "Witness Consciousness: Separates the unchanging aware Self from fleeting emotions, body-pride, and external drama.",
+      "Fearless Clarity: Strips away ritualism and spiritual ego in 20 short, piercing chapters."
+    ],
+    "bestFor": "Thinkers, overthinkers, and Advaita readers who love razor-sharp, zero-fluff non-duality.",
+    "skipIf": "You need a practical daily habit or karma-yoga guide for worldly duties (read the Bhagavad Gita or Patanjali's Yoga Sutras first)."
+  },
+  {
+    "id": "mahabharata-krishna-dharma",
+    "title": "Mahabharata: The Greatest Spiritual Epic of All Time (Torchlight Publishing)",
+    "author": "Krishna Dharma (Torchlight Publishing)",
+    "year": 1999,
+    "cover": "covers/mahabharata-epic.jpg",
+    "coverColor": "#7a3b1e",
+    "category": "Scripture",
+    "difficulty": "Beginner",
+    "style": "Narrative English Retelling",
+    "readingTime": "22–28 hours",
+    "pages": 1026,
+    "publicDomain": false,
+    "tags": ["itihasa", "mahabharata", "dharma", "krishna", "epic", "ethics", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Mahabharata+Krishna+Dharma+Torchlight",
+    "coreThesis": "An immersive, fast-flowing English novelization of all 18 Parvas of Vyasa's Mahabharata—making the sprawling web of vows, ambition, friendship, betrayal, and the Kurukshetra war gripping for modern readers.",
+    "questions": [
+      "What is the most readable single-volume English version of the complete Mahabharata?",
+      "Which Mahabharata retelling keeps the story gripping without losing spiritual depth?"
+    ],
+    "keyIdeas": [
+      "Complete Narrative Arc in One Volume: Carries readers smoothly from Shantanu and Bhishma's vow through Draupadi's humiliation, exile, Kurukshetra, and the Pandavas' final ascent.",
+      "Shades of Gray in Dharma: Shows how noble characters fail when pride, blind loyalty, or silence compromises truth.",
+      "Story-First Accessibility: Reads like an epic novel while preserving the spiritual core of Krishna's counsel."
+    ],
+    "bestFor": "English readers who want to experience the entire Mahabharata in one compelling, page-turning volume without getting lost in 10-volume academic prose.",
+    "skipIf": "You want a literal, scholarly, verse-by-verse translation of all 100,000 shlokas (look for Bibek Debroy's 10-volume Penguin set or Gita Press's 6-volume Hindi/Sanskrit set)."
   }
 ]
