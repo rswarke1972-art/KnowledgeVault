@@ -782,5 +782,145 @@
     ],
     "bestFor": "English readers wanting a complete, accessible public-domain translation of all 10 Mandalas in one place.",
     "skipIf": "You want modern linguistic/academic precision (read Stephanie Jamison & Joel Brereton's 3-volume Oxford translation instead—Griffith's 1896 Victorian verse is dated in places)."
+  },
+  {
+    "id": "rigveda-jamison-brereton-oup",
+    "title": "The Rigveda: The Earliest Religious Poetry of India (Oxford University Press)",
+    "author": "Vedic Rishis / Tr. Stephanie W. Jamison & Joel P. Brereton (OUP)",
+    "year": 2014,
+    "cover": "covers/rigveda-jamison-brereton.jpg",
+    "coverColor": "#3d121a",
+    "category": "Scripture",
+    "difficulty": "Dense",
+    "style": "Scholarly English Translation",
+    "readingTime": "40–55 hours",
+    "pages": 1725,
+    "publicDomain": false,
+    "tags": ["vedas", "rigveda", "hindu-scripture", "shruti", "oxford-university-press", "poetry", "sanskrit-studies", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=The+Rigveda+Earliest+Religious+Poetry+Jamison+Brereton+Oxford",
+    "coreThesis": "The landmark 3-volume Oxford University Press translation—the first complete modern scholarly English rendering of all 1,028 Rigvedic hymns in over a century, restoring poetic precision, ritual context, and linguistic clarity.",
+    "questions": [
+      "What is the most accurate modern English translation of the complete Rigveda?",
+      "How does the Jamison & Brereton Rigveda compare to Griffith's 1896 translation?"
+    ],
+    "keyIdeas": [
+      "Modern Linguistic Precision: Replaces dated Victorian archaisms with clear, poetic English grounded in a century of Vedic philology.",
+      "Ritual & Poetic Context: Explains the Soma sacrifice, Indra/Agni/Varuna hymns, and Rta (cosmic order) with detailed introductions for every Mandala.",
+      "Complete 10-Mandala Set: Includes philosophical hymns (Nasadiya Sukta, Purusha Sukta) alongside ancient family-book poetry."
+    ],
+    "bestFor": "Serious English readers, researchers, and poetry lovers who want the gold-standard modern translation rather than 19th-century Victorian verse.",
+    "skipIf": "You want a Hindi/Sanskrit traditional commentary (choose Dayananda Saraswati or Vishva Bandhu's editions) or an inexpensive single-volume paperback."
+  },
+  {
+    "id": "yajurveda-tulsi-ram",
+    "title": "Yajurveda: Sanskrit, Transliteration & English (Arsh Sahitya Prachar Trust)",
+    "author": "Vedic Rishis / Tr. Dr. Tulsi Ram (Arsh Sahitya Prachar Trust)",
+    "year": 2013,
+    "cover": "https://archive.org/services/img/wg866",
+    "coverColor": "#2d3b4e",
+    "category": "Scripture",
+    "difficulty": "Intermediate",
+    "style": "Sanskrit + Transliteration + English",
+    "readingTime": "24–32 hours",
+    "pages": 1096,
+    "publicDomain": false,
+    "tags": ["vedas", "yajurveda", "hindu-scripture", "shruti", "dayananda-tradition", "ritual", "ethics", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Yajurveda+Dr+Tulsi+Ram+English",
+    "coreThesis": "Presents the complete Shukla Yajurveda in original Sanskrit, Roman transliteration, and clear English in the Aarsh tradition of Maharshi Yaska and Swami Dayananda—focusing on yajna (noble action), civic duty, inner peace (Shanti Patha), and ethical living.",
+    "questions": [
+      "Which English edition of the Yajurveda includes original Sanskrit, transliteration, and clear commentary?",
+      "Where does the famous Gayatri/Shanti mantra and Ishavasya Upanishad (Chapter 40) appear in the Vedas?"
+    ],
+    "keyIdeas": [
+      "Yajna as Noble Action: Interprets Vedic yajna beyond mechanical ritual—connecting worship with social harmony, environmental care, and mental discipline.",
+      "40 Chapters in Full: Culminates in Chapter 40 (the celebrated Ishavasya Upanishad) on seeing the Divine in all beings.",
+      "Accessible Triple Layout: Pairs Devanagari Sanskrit, Roman pronunciation, and lucid English on every mantra."
+    ],
+    "bestFor": "English readers wanting a clean, readable Yajurveda with Sanskrit and transliteration in Swami Dayananda's rationalist Vedic tradition.",
+    "skipIf": "You are looking for Krishna Yajurveda (Taittiriya Samhita) or classical Sayana ritual commentary."
+  },
+  {
+    "id": "samaveda-tulsi-ram",
+    "title": "Samaveda: Sanskrit, Transliteration & English (Arsh Sahitya Prachar Trust)",
+    "author": "Vedic Rishis / Tr. Dr. Tulsi Ram (Arsh Sahitya Prachar Trust)",
+    "year": 2013,
+    "cover": "https://archive.org/services/img/wg867",
+    "coverColor": "#3e2d4e",
+    "category": "Scripture",
+    "difficulty": "Intermediate",
+    "style": "Sanskrit + Transliteration + English",
+    "readingTime": "18–24 hours",
+    "pages": 846,
+    "publicDomain": false,
+    "tags": ["vedas", "samaveda", "hindu-scripture", "shruti", "music", "chants", "dayananda-tradition", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Samaveda+Dr+Tulsi+Ram+English",
+    "coreThesis": "The Veda of sacred melody and chant—presenting all 1,875 mantras of the Samaveda with Sanskrit text, Roman transliteration, and English commentary highlighting devotion, harmony, and the roots of Indian classical music.",
+    "questions": [
+      "Which Veda is the origin of Indian classical music and sacred chanting?",
+      "Where can I read the Samaveda in English with Sanskrit and transliteration?"
+    ],
+    "keyIdeas": [
+      "Roots of Sama-Gana: Shows how Rigvedic verses were set to musical scales (Svara), laying the foundation for Indian classical music.",
+      "Purvarchika & Uttararchika: Covers both structural halves of the Samaveda Samhita with clear thematic notes.",
+      "Devotion & Cosmic Harmony: Emphasizes inner purification, gratitude, and joyful spiritual contemplation."
+    ],
+    "bestFor": "English readers, musicians, and students wanting an approachable Samaveda edition with Sanskrit and Roman transliteration.",
+    "skipIf": "You want musical notation (Swaralipi) for traditional Vedic Sama-gana chanting—this focuses on text and meaning."
+  },
+  {
+    "id": "vedamrita-yajurveda-subhashitavali",
+    "title": "Vedamrita 9: Yajurveda Subhashitavali (Vishwavidyalaya Prakashan)",
+    "author": "Padma Shri Dr. Kapil Dev Dwivedi",
+    "year": 1995,
+    "cover": "covers/vedamrita-yajurveda.jpg",
+    "coverColor": "#7d6846",
+    "category": "Scripture",
+    "difficulty": "Beginner",
+    "style": "Thematic Anthology (Sanskrit + Hindi)",
+    "readingTime": "5–7 hours",
+    "pages": 210,
+    "publicDomain": false,
+    "tags": ["vedas", "yajurveda", "hindu-scripture", "ethics", "short-read", "hindi", "mindset", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Vedamrita+Yajurveda+Subhashitavali+Kapil+Dev+Dwivedi",
+    "coreThesis": "A curated, topic-wise anthology of the finest practical and ethical mantras from the Yajurveda—selected by renowned Sanskrit scholar Dr. Kapil Dev Dwivedi to make Vedic wisdom immediately readable for modern life.",
+    "questions": [
+      "What is the easiest beginner book to start reading Vedic wisdom in Hindi?",
+      "Where can I find selected practical Yajurveda mantras organized by theme?"
+    ],
+    "keyIdeas": [
+      "Thematic Curation: Groups Yajurveda mantras by everyday themes—courage, peace, health, truthfulness, and social harmony.",
+      "Zero Academic Clutter: Ideal length (210 pages) with crisp Sanskrit verses and clear Hindi explanations.",
+      "Practical Daily Reflection: Works like a daily quote-and-reflection handbook drawn straight from Shruti."
+    ],
+    "bestFor": "Beginners and Hindi readers who feel intimidated by 1,000-page Vedic Samhitas and want a clear, curated starting point.",
+    "skipIf": "You want every single mantra of the Yajurveda in sequential order rather than a curated selection."
+  },
+  {
+    "id": "atharvaveda-ganga-sahay-sharma",
+    "title": "Atharvaveda (Hindi Edition — Dr. Ganga Sahay Sharma)",
+    "author": "Vedic Rishis / Tr. Dr. Ganga Sahay Sharma (Sanskrit Sahitya Prakashan)",
+    "year": 2005,
+    "cover": "covers/atharvaveda-sharma.jpg",
+    "coverColor": "#b84e14",
+    "category": "Scripture",
+    "difficulty": "Intermediate",
+    "style": "Sanskrit + Hindi Translation",
+    "readingTime": "24–30 hours",
+    "pages": 1064,
+    "publicDomain": false,
+    "tags": ["vedas", "atharvaveda", "hindu-scripture", "shruti", "ayurveda", "peace", "hindi", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Atharvaveda+Hindi+Ganga+Sahay+Sharma",
+    "coreThesis": "The fourth Veda—unique for grounding spirituality in everyday human life: healing herbs (early Ayurveda), protection, marriage hymns, civic harmony, and the celebrated Prithvi Sukta (Hymn to Mother Earth).",
+    "questions": [
+      "Which Veda focuses on healing (Ayurveda), everyday life, and the Hymn to Mother Earth (Prithvi Sukta)?",
+      "Where can I read the complete Atharvaveda in clear Hindi?"
+    ],
+    "keyIdeas": [
+      "Prithvi Sukta (Bhumi Sukta): Contains the famous 63-verse Vedic hymn celebrating Earth's biodiversity, rivers, and human stewardship.",
+      "Roots of Ayurveda & Healing: Preserves ancient prayers and herbal/healing traditions for physical and mental well-being.",
+      "Everyday Social & Philosophical Hymns: Balances household blessings, peace prayers, and profound metaphysical suktas on Skambha and Kala (Time)."
+    ],
+    "bestFor": "Hindi readers wanting a complete, accessible one-volume Atharvaveda with clear Hindi translation.",
+    "skipIf": "You need an English translation (look for Maurice Bloomfield or W.D. Whitney's English editions instead)."
   }
 ]
