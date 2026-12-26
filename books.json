@@ -1146,5 +1146,117 @@
     ],
     "bestFor": "English readers who want to experience the entire Mahabharata in one compelling, page-turning volume without getting lost in 10-volume academic prose.",
     "skipIf": "You want a literal, scholarly, verse-by-verse translation of all 100,000 shlokas (look for Bibek Debroy's 10-volume Penguin set or Gita Press's 6-volume Hindi/Sanskrit set)."
+  },
+  {
+    "id": "charaka-samhita-pv-sharma",
+    "title": "Caraka Samhita: Text with English Translation (Chaukhambha Orientalia)",
+    "author": "Acharya Charaka / Tr. Prof. P.V. Sharma (Chaukhambha Orientalia)",
+    "year": 1981,
+    "cover": "covers/charaka-samhita.jpg",
+    "coverColor": "#753028",
+    "category": "Science",
+    "difficulty": "Dense",
+    "style": "Classical Ayurveda (Sanskrit + English)",
+    "readingTime": "35–45 hours",
+    "pages": 1200,
+    "publicDomain": false,
+    "tags": ["ayurveda", "charaka-samhita", "medicine", "chaukhambha", "health", "philosophy", "sanskrit-studies", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Charaka+Samhita+PV+Sharma+Chaukhambha",
+    "coreThesis": "The foundational treatise of internal medicine in Ayurveda—uniting clinical diagnosis, Tridosha theory (Vata, Pitta, Kapha), herbal pharmacology, seasonal routines (Ritucharya), and medical ethics with Sankhya-Nyaya philosophy.",
+    "questions": [
+      "What is the foundational classical text of Ayurvedic internal medicine?",
+      "Which English translation of the Charaka Samhita is standard for students and researchers?"
+    ],
+    "keyIdeas": [
+      "Tridosha & Preventive Health: Explains how diet, sleep, seasonal habits (Dinacharya & Ritucharya), and mental balance prevent disease before medication is needed.",
+      "Eight Sthanas (Sections): Systematically covers Sutrasthana (principles), Nidanasthana (diagnosis), Vimana, Sharira (anatomy/embryology), Indriya, Chikitsa (therapeutics), Kalpa, and Siddhi.",
+      "Physician's Oath & Ethics: Preserves ancient clinical ethics, compassionate bedside conduct, and rigorous observation-based diagnosis."
+    ],
+    "bestFor": "Ayurveda students, medical historians, and serious health researchers wanting Prof. P.V. Sharma's complete Sanskrit-plus-English Chaukhambha edition.",
+    "skipIf": "You want a quick modern lifestyle guide on Ayurvedic cooking—this is an encyclopedic classical medical textbook."
+  },
+  {
+    "id": "kautilya-arthashastra-jaico",
+    "title": "Kautilya's Arthashastra: Financial Management & Economic Governance (Jaico)",
+    "author": "Kautilya / Chanakya (Jaico Publishing House)",
+    "year": 2010,
+    "cover": "covers/arthashastra.jpg",
+    "coverColor": "#8c2b1e",
+    "category": "History",
+    "difficulty": "Beginner",
+    "style": "Economic & Governance Analysis",
+    "readingTime": "4–5 hours",
+    "pages": 152,
+    "publicDomain": false,
+    "tags": ["arthashastra", "chanakya", "kautilya", "economics", "strategy", "governance", "power", "short-read", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Kautilya+Arthashastra+Jaico",
+    "coreThesis": "Written over 2,400 years ago, Kautilya's Arthashastra treats economic prosperity (Artha) as the bedrock of stable governance—demonstrating how taxation, treasury discipline, trade regulation, and anti-corruption audits sustain a nation.",
+    "questions": [
+      "What did Kautilya's Arthashastra actually teach about economics, taxation, and statecraft?",
+      "Is there a concise modern introduction to the Arthashastra?"
+    ],
+    "keyIdeas": [
+      "Prosperity as the Root of Dharma: Argues that ethical society and military security both collapse without a well-managed treasury.",
+      "Taxation & Citizen Welfare: Advocates fair, predictable taxation ('like a bee gathering honey without harming the flower') alongside infrastructure and disaster relief.",
+      "Accountability & Audits: Details strict checks against embezzlement, trade monopolies, and administrative corruption."
+    ],
+    "bestFor": "Students of economics, history, and strategy who want a sharp 152-page Jaico overview applying Kautilya's principles to modern governance.",
+    "skipIf": "You want the complete, unabridged 15-book Sanskrit-English translation of the Arthashastra (read L.N. Rangarajan's Penguin Classics or R.P. Kangle's 3-volume edition instead)."
+  },
+  {
+    "id": "chanakya-neeti-sutras",
+    "title": "Chanakya Neeti: Sutras of Chanakya Included",
+    "author": "Acharya Chanakya",
+    "year": 2012,
+    "cover": "covers/chanakya-neeti.jpg",
+    "coverColor": "#a86b1d",
+    "category": "Self Help",
+    "difficulty": "Beginner",
+    "style": "Aphorisms & Practical Ethics",
+    "readingTime": "3–4 hours",
+    "pages": 188,
+    "publicDomain": false,
+    "tags": ["chanakya", "ethics", "strategy", "mindset", "discipline", "short-read", "human-behavior", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Chanakya+Neeti+Sutras+of+Chanakya",
+    "coreThesis": "Sharp, unsentimental aphorisms on human nature, friendship, discipline, wealth, and self-mastery—teaching how to judge character, protect your peace, and act decisively without naivety.",
+    "questions": [
+      "What is a short, practical Indian classic on human nature, boundaries, and strategy?",
+      "How does Chanakya Neeti differ from Kautilya's Arthashastra?"
+    ],
+    "keyIdeas": [
+      "Unfiltered Realism on People: Warns against sharing secrets carelessly, trusting flattery, or ignoring small red flags in friends and allies.",
+      "Discipline & Self-Control: Treats education, speech restraint, and emotional steadiness as a person's real wealth.",
+      "Bite-Sized Sutras: Easy to read in short daily bursts, pairing Chanakya Neeti verses with Chanakya Sutras."
+    ],
+    "bestFor": "Readers who enjoy direct, realistic life advice on boundaries, character judgment, and personal strategy.",
+    "skipIf": "You want nuanced modern psychology or gentle self-help—Chanakya's tone is blunt, pragmatic, and occasionally harsh."
+  },
+  {
+    "id": "natyasastra-manomohan-ghosh",
+    "title": "The Natyasastra (Asiatic Society / Manomohan Ghosh)",
+    "author": "Bharata Muni / Tr. Manomohan Ghosh (Asiatic Society of Bengal)",
+    "year": 1951,
+    "cover": "https://archive.org/services/img/uebd_natya-shastra-a-treatise-on-hindu-dramaturgy-and-histrionics-vol-01-translated-b",
+    "coverColor": "#3e2f24",
+    "category": "History",
+    "difficulty": "Dense",
+    "style": "Classical Treatise (English Translation)",
+    "readingTime": "24–32 hours",
+    "pages": 652,
+    "publicDomain": true,
+    "tags": ["natyashastra", "arts", "drama", "music", "rasa-theory", "poetics", "asiatic-society", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Natyasastra+Manomohan+Ghosh",
+    "coreThesis": "Attributed to Bharata Muni, the Natyasastra is the foundational encyclopedia of Indian performing arts—codifying Rasa theory (how art evokes emotion), classical dance mudras, stage architecture, musicology, and dramatic structure.",
+    "questions": [
+      "Where did Indian classical dance, drama, and Rasa theory originate?",
+      "Which English translation of Bharata Muni's Natyasastra is the classic standard?"
+    ],
+    "keyIdeas": [
+      "Rasa & Bhava Theory: Explains the psychology of aesthetic emotion—how eight foundational feelings (Shringara, Hasya, Karuna, Raudra, Vira, Bhayanaka, Bibhatsa, Adbhuta) transform into shared Rasa.",
+      "Total Theater Architecture: Covers stage construction, acoustics, costumes, lighting, and gesture language (Abhinaya & Mudras).",
+      "Music & Prosody: Preserves ancient scales, instruments, and poetic meters in Volume 2."
+    ],
+    "bestFor": "Artists, storytellers, classical dancers, musicians, and literature students wanting Manomohan Ghosh's landmark Asiatic Society translation.",
+    "skipIf": "You want a short modern summary of Indian aesthetics—start with an introduction to Rasa theory before diving into 36 chapters of technical stagecraft."
   }
 ]
