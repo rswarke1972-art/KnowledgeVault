@@ -1258,5 +1258,145 @@
     ],
     "bestFor": "Artists, storytellers, classical dancers, musicians, and literature students wanting Manomohan Ghosh's landmark Asiatic Society translation.",
     "skipIf": "You want a short modern summary of Indian aesthetics—start with an introduction to Rasa theory before diving into 36 chapters of technical stagecraft."
+  },
+  {
+    "id": "100m-leads-alex-hormozi",
+    "title": "$100M Leads: How to Get Strangers to Want to Buy Your Stuff (Acquisition.com)",
+    "author": "Alex Hormozi (Acquisition.com)",
+    "year": 2023,
+    "cover": "covers/100m-leads.jpg",
+    "coverColor": "#17569b",
+    "category": "Self Help",
+    "difficulty": "Beginner",
+    "style": "Tactical Playbook",
+    "readingTime": "6–8 hours",
+    "pages": 385,
+    "publicDomain": false,
+    "tags": ["marketing", "strategy", "entrepreneurship", "persuasion", "short-read", "discipline"],
+    "buyUrl": "https://www.amazon.in/s?k=100M+Leads+Alex+Hormozi",
+    "coreThesis": "Attention and customer growth aren't magic—they come from consistently executing the 'Core Four' (warm outreach, cold outreach, free content, and paid ads) paired with lead magnets that deliver real value before asking for a sale.",
+    "questions": [
+      "How do I get strangers to notice a new website, channel, or product without a big budget?",
+      "What is the most practical, step-by-step book on lead generation and content marketing?"
+    ],
+    "keyIdeas": [
+      "The Core Four: Every business gets strangers to notice it through only four levers—warm outreach, cold outreach, posting free content, or running paid ads.",
+      "Lead Magnets That Actually Solve Problems: Give away a complete solution to a narrow problem first so buyers trust your main offer.",
+      "Rule of 100: Commit to 100 outreach messages, 100 minutes of content, or $100/day in ads for 100 days before judging results."
+    ],
+    "bestFor": "Creators, indie builders, and small business owners who want blunt, zero-fluff execution steps instead of vague marketing theory.",
+    "skipIf": "You dislike direct-response sales tone or want brand-storytelling theory rather than tactical checklists."
+  },
+  {
+    "id": "intermezzo-sally-rooney",
+    "title": "Intermezzo (Faber & Faber / Companhia das Letras)",
+    "author": "Sally Rooney",
+    "year": 2024,
+    "cover": "covers/intermezzo.jpg",
+    "coverColor": "#282870",
+    "category": "Fiction",
+    "difficulty": "Intermediate",
+    "style": "Literary Fiction",
+    "readingTime": "8–10 hours",
+    "pages": 465,
+    "publicDomain": false,
+    "tags": ["fiction", "grief", "loneliness", "relationships", "human-behavior", "family"],
+    "buyUrl": "https://www.amazon.in/s?k=Intermezzo+Sally+Rooney",
+    "coreThesis": "Following the death of their father, two wildly different brothers—Peter, a successful Dublin lawyer unraveling in silence, and Ivan, an awkward 22-year-old chess player—navigate grief, loneliness, and messy love.",
+    "questions": [
+      "What modern literary novel captures grief, sibling distance, and quiet loneliness honestly?",
+      "Is Intermezzo worth reading if I liked Normal People?"
+    ],
+    "keyIdeas": [
+      "Two Contrasting Ways of Grieving: Contrasts Peter's chaotic high-functioning mask with Ivan's hyper-rational, socially isolated chess mindset.",
+      "Intimacy & Miscommunication: Explores how people hurt the ones they care about most when they cannot name their own pain.",
+      "Chess as Metaphor: Uses Ivan's quiet chess matches as an 'intermezzo'—an unexpected in-between move that changes the whole board."
+    ],
+    "bestFor": "Readers of character-driven literary fiction who appreciate psychological realism, grief, and complex sibling relationships.",
+    "skipIf": "You want fast plot twists or dislike stream-of-consciousness prose without quotation marks."
+  },
+  {
+    "id": "wilful-blindness-margaret-heffernan",
+    "title": "Wilful Blindness (Simon & Schuster)",
+    "author": "Margaret Heffernan (Simon & Schuster)",
+    "year": 2011,
+    "cover": "covers/wilful-blindness.jpg",
+    "coverColor": "#424a5c",
+    "category": "Psychology",
+    "difficulty": "Beginner",
+    "style": "Behavioral Psychology & Case Studies",
+    "readingTime": "7–9 hours",
+    "pages": 414,
+    "publicDomain": false,
+    "tags": ["psychology", "human-behavior", "groupthink", "decision-making", "ethics", "leadership"],
+    "buyUrl": "https://www.amazon.in/s?k=Wilful+Blindness+Margaret+Heffernan",
+    "coreThesis": "People and organizations rarely fail from lack of information—they fail because comfort, fear of conflict, conformity, and groupthink make them look away from obvious red flags right in front of them.",
+    "questions": [
+      "Why do smart people and organizations ignore obvious warning signs until disaster hits?",
+      "What is a readable psychology book on groupthink, conformity, and moral courage?"
+    ],
+    "keyIdeas": [
+      "Why We Look Away: Explains how obedience, bystander apathy, and love of harmony silence uncomfortable truths.",
+      "Real-World Case Studies: Examines disasters from asbestos cover-ups and financial crashes to medical errors and whistleblowers.",
+      "The Power of Dissent: Shows how inviting one honest 'Cassandra' voice into a group prevents catastrophic blind spots."
+    ],
+    "bestFor": "Readers of Malcolm Gladwell or Daniel Kahneman who want compelling real-world psychology on conformity and independent thinking.",
+    "skipIf": "You prefer lab neuroscience experiments over investigative journalism and organizational stories."
+  },
+  {
+    "id": "behavior-ops-manual-chase-hughes",
+    "title": "The Behavior Ops Manual (Applied Behavior Research)",
+    "author": "Chase Hughes (Applied Behavior Research)",
+    "year": 2022,
+    "cover": "covers/behavior-ops-manual.jpg",
+    "coverColor": "#8c2626",
+    "category": "Psychology",
+    "difficulty": "Dense",
+    "style": "Tactical Behavioral Field Manual",
+    "readingTime": "20–26 hours",
+    "pages": 1027,
+    "publicDomain": false,
+    "tags": ["psychology", "human-behavior", "persuasion", "body-language", "influence", "communication"],
+    "buyUrl": "https://www.amazon.in/s?k=The+Behavior+Ops+Manual+Chase+Hughes",
+    "coreThesis": "An exhaustive 1,000-page field manual on human behavioral profiling, nonverbal micro-cues, interrogation-grade listening, and ethical influence frameworks like the FATE model (Focus, Authority, Tribe, Emotion).",
+    "questions": [
+      "What is the most comprehensive manual on reading body language, micro-expressions, and human behavior?",
+      "How does Chase Hughes's FATE model explain persuasion and social influence?"
+    ],
+    "keyIdeas": [
+      "Baseline Before Judgment: Teaches how to observe someone's normal stress/comfort baseline before reading any body-language signal.",
+      "The FATE & Authority Frameworks: Maps the four primal triggers (Focus, Authority, Tribe, Emotion) that drive human compliance.",
+      "Deception & Rapport Profiling: Breaks down linguistics, eye-accessing myths vs. real stress clusters, and active elicitation."
+    ],
+    "bestFor": "Advanced psychology readers, negotiators, and investigators wanting a massive reference manual on behavioral analysis.",
+    "skipIf": "You want a light 200-page social skills book—at 1,027 pages, this reads like a dense military/intelligence training manual."
+  },
+  {
+    "id": "biology-of-belief-bruce-lipton",
+    "title": "The Biology of Belief (Hay House)",
+    "author": "Bruce H. Lipton, Ph.D. (Hay House)",
+    "year": 2005,
+    "cover": "covers/biology-of-belief.jpg",
+    "coverColor": "#274754",
+    "category": "Science",
+    "difficulty": "Beginner",
+    "style": "Popular Science & Epigenetics",
+    "readingTime": "4–5 hours",
+    "pages": 188,
+    "publicDomain": false,
+    "tags": ["biology", "epigenetics", "mindset", "consciousness", "health", "short-read"],
+    "buyUrl": "https://www.amazon.in/s?k=The+Biology+of+Belief+Bruce+Lipton",
+    "coreThesis": "Challenges strict genetic determinism by exploring epigenetics—arguing that cell membranes, environmental signals, stress chemistry, and subconscious beliefs powerfully shape how genes are expressed.",
+    "questions": [
+      "How do stress, environment, and beliefs affect our biology and gene expression?",
+      "Is The Biology of Belief strict science or mind-body philosophy?"
+    ],
+    "keyIdeas": [
+      "Beyond Genetic Determinism: Explains how environmental signals trigger cell receptors to turn genes on or off.",
+      "Stress vs. Growth Mode: Shows how chronic fear and cortisol shut down immune and cellular repair systems.",
+      "Subconscious Programming: Connects childhood conditioning to adult stress responses."
+    ],
+    "bestFor": "Readers interested in mind-body health, stress biology, and accessible epigenetics concepts.",
+    "skipIf": "You want a strictly peer-reviewed molecular biology textbook—Lipton blends real cell biology with speculative quantum/spiritual claims."
   }
 ]
