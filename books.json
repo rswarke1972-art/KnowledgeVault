@@ -1510,5 +1510,117 @@
     ],
     "bestFor": "Sanskrit scholars, Vedic researchers, and university libraries seeking the definitive multi-commentary critical edition.",
     "skipIf": "You do not read Sanskrit—there is no Hindi or English translation in this purely Sanskrit critical edition."
+  },
+  {
+    "id": "harivamsha-purana-gita-press",
+    "title": "Shri Harivamsha Purana: Mahabharata Khilabhag (Gita Press — Code 38)",
+    "author": "Maharshi Vedavyasa (Gita Press, Gorakhpur — Code 38)",
+    "year": 1995,
+    "cover": "covers/harivamsha-gita-press.jpg",
+    "coverColor": "#b83b14",
+    "category": "Scripture",
+    "difficulty": "Intermediate",
+    "style": "Itihasa Supplement / Purana (Sanskrit + Hindi)",
+    "readingTime": "28–36 hours",
+    "pages": 1421,
+    "publicDomain": false,
+    "tags": ["puranas", "itihasa", "mahabharata", "harivamsha", "krishna-lila", "gita-press", "hindi", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Harivansh+Puran+Code+38+Gita+Press+Gorakhpur",
+    "coreThesis": "The official Khila-Parva (epilogue/appendix) to the Mahabharata—divided into Harivamsha, Vishnu, and Bhavishya Parvas to trace the Yadavas' lineage and preserve one of the earliest complete accounts of Sri Krishna's life.",
+    "questions": [
+      "What is the Harivamsha Purana, and how does it connect to the Mahabharata?",
+      "Which Gita Press edition gives the complete Harivamsha with Hindi translation?"
+    ],
+    "keyIdeas": [
+      "Bridge Between Mahabharata & Bhagavatam: Supplies the full backstory of Krishna's Vrindavan, Mathura, and Dwarka years that the main Mahabharata leaves brief.",
+      "Three Parvas: Moves from Harivamsha Parva (solar/lunar lineages) to Vishnu Parva (Krishna's feats) and Bhavishya Parva (future cosmic cycles).",
+      "Sanskrit + Hindi Tika: Gita Press Code 38 pairs original shlokas with clear Hindi commentary."
+    ],
+    "bestFor": "Hindi readers finishing the Mahabharata who want the authentic Gita Press Khila-Parva on Sri Krishna's life and lineage.",
+    "skipIf": "You prefer an unabridged modern English translation (read Bibek Debroy's Penguin Classics Harivamsha instead)."
+  },
+  {
+    "id": "harivamsha-bibek-debroy-penguin",
+    "title": "Harivamsha (Penguin Classics — Tr. Bibek Debroy)",
+    "author": "Maharshi Vedavyasa / Tr. Bibek Debroy (Penguin Books)",
+    "year": 2016,
+    "cover": "covers/harivamsha-bibek-debroy.jpg",
+    "coverColor": "#1d4e89",
+    "category": "Scripture",
+    "difficulty": "Intermediate",
+    "style": "Critical English Translation",
+    "readingTime": "12–16 hours",
+    "pages": 559,
+    "publicDomain": false,
+    "tags": ["puranas", "itihasa", "mahabharata", "harivamsha", "krishna-lila", "penguin-classics", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Harivamsha+Bibek+Debroy+Penguin",
+    "coreThesis": "Dr. Bibek Debroy's crisp, unabridged English translation of the Critical Edition (BORI) of the Harivamsha—serving as the companion volume to his 10-volume Mahabharata set.",
+    "questions": [
+      "What is the best modern English translation of the Harivamsha?",
+      "How does Bibek Debroy's Harivamsha differ from the Gita Press edition?"
+    ],
+    "keyIdeas": [
+      "BORI Critical Edition Text: Strips away later medieval interpolations to present the earliest critical Sanskrit recension in clean English.",
+      "Unabridged Narrative Flow: Covers the Yadavas, Krishna's childhood, Rukmini's marriage, and cosmic hymns without skipping verses.",
+      "Scholarly Notes Without Clutter: Explains lineage terms and cross-references to the Mahabharata cleanly."
+    ],
+    "bestFor": "English readers who read Bibek Debroy's Mahabharata and want the matching Penguin Classics Harivamsha.",
+    "skipIf": "You want Hindi commentary or traditional Gita Press devotional framing (choose Code 38 instead)."
+  },
+  {
+    "id": "narasimha-purana-gita-press",
+    "title": "Shri Narasimha Purana (Sachitra — Gita Press)",
+    "author": "Sage Vedavyasa (Gita Press, Gorakhpur — Code 1113)",
+    "year": 2000,
+    "cover": "covers/narasimha-purana.jpg",
+    "coverColor": "#c45b1a",
+    "category": "Scripture",
+    "difficulty": "Beginner",
+    "style": "Illustrated Upapurana (Hindi)",
+    "readingTime": "5–7 hours",
+    "pages": 160,
+    "publicDomain": false,
+    "tags": ["upapuranas", "puranas", "hindu-scripture", "gita-press", "narasimha", "prahlada", "bhakti", "hindi", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Narasimha+Puran+Code+1113+Gita+Press+Gorakhpur",
+    "coreThesis": "One of the earliest and most revered Upapuranas, celebrating Lord Vishnu's fierce Narasimha (Man-Lion) Avatar, Prahlada's unshakeable devotion, and the Ashtanga Yoga of steady surrender.",
+    "questions": [
+      "Which Upapurana focuses on Lord Narasimha and Prahlada's devotion in a short, readable format?",
+      "What does the Narasimha Purana teach beyond the Hiranyakashipu story?"
+    ],
+    "keyIdeas": [
+      "Narasimha & Prahlada: Centers on how fearless devotion overcomes tyranny and ego.",
+      "Condensed Epics & Avatars: Includes crisp narratives of Rama, Krishna, and Surya worship alongside Ashtanga Yoga.",
+      "Compact & Accessible: At ~160 pages in Gita Press's illustrated Hindi edition (Code 1113), it is easy to finish in a weekend."
+    ],
+    "bestFor": "Beginners and Hindi readers wanting an authentic, short Gita Press Upapurana centered on Narasimha-bhakti.",
+    "skipIf": "You want one of the massive 18 Mahapuranas (try Vishnu Purana or Bhagavatam for broader scope)."
+  },
+  {
+    "id": "kalki-purana-hindi",
+    "title": "Kalki Purana (Hindi Edition)",
+    "author": "Traditional Upapurana Canon (Hindi Edition)",
+    "year": 2005,
+    "cover": "https://archive.org/services/img/HindiBookKalkiPuran",
+    "coverColor": "#4a2424",
+    "category": "Scripture",
+    "difficulty": "Beginner",
+    "style": "Illustrated Upapurana (Hindi)",
+    "readingTime": "6–8 hours",
+    "pages": 259,
+    "publicDomain": false,
+    "tags": ["upapuranas", "puranas", "hindu-scripture", "kalki", "kaliyuga", "prophecy", "dharma", "hindi", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Kalki+Puran+Hindi",
+    "coreThesis": "A prophetic Upapurana chronicling the future advent of Lord Kalki—Vishnu's tenth avatar born in Shambhala village to end the moral collapse of Kaliyuga and restore Satya Yuga.",
+    "questions": [
+      "Which scripture tells the complete story of Lord Kalki's birth, marriage, and the end of Kaliyuga?",
+      "Is the Kalki Purana one of the 18 Mahapuranas or an Upapurana?"
+    ],
+    "keyIdeas": [
+      "Birth in Shambhala: Introduces Kalki's parents (Vishnuyasha and Sumati), his training under Parashurama, and his white horse Devadatta.",
+      "Portrait of Kaliyuga: Depicts how greed, hypocrisy, and broken trust peak before cosmic renewal.",
+      "Restoration of Dharma: Narrates the defeat of Kali and the transition back into Satya Yuga."
+    ],
+    "bestFor": "Hindi readers curious about the complete Kalki Avatar narrative and Hindu end-of-yuga eschatology.",
+    "skipIf": "You are strictly looking for one of the 18 classical Mahapuranas—Kalki Purana is a later Upapurana."
   }
 ]
