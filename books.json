@@ -922,5 +922,117 @@
     ],
     "bestFor": "Hindi readers wanting a complete, accessible one-volume Atharvaveda with clear Hindi translation.",
     "skipIf": "You need an English translation (look for Maurice Bloomfield or W.D. Whitney's English editions instead)."
+  },
+  {
+    "id": "ishadi-nau-upanishad-gita-press",
+    "title": "Ishadi Nau Upanishad (Gita Press — Code 66)",
+    "author": "Vedic Rishis (Gita Press, Gorakhpur — Code 66)",
+    "year": 1990,
+    "cover": "covers/ishadi-nau-upanishad.jpg",
+    "coverColor": "#c97a28",
+    "category": "Philosophy",
+    "difficulty": "Intermediate",
+    "style": "Sanskrit + Hindi Shankarabhashya",
+    "readingTime": "14–18 hours",
+    "pages": 547,
+    "publicDomain": false,
+    "tags": ["upanishads", "vedanta", "advaita", "shankaracharya", "gita-press", "philosophy", "non-duality", "hindi", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Ishadi+Nau+Upanishad+Code+66+Gita+Press+Gorakhpur",
+    "coreThesis": "Brings together nine foundational Upanishads—Isha, Kena, Katha, Prashna, Mundaka, Mandukya, Taittiriya, Aitareya, and Shvetashvatara—with Adi Shankaracharya's Advaita Vedanta commentary in clear Hindi.",
+    "questions": [
+      "Which single book is the best starting point to read the main Upanishads in Hindi?",
+      "Where can I read Isha, Kena, Katha, and Mandukya Upanishads with Shankaracharya's commentary?"
+    ],
+    "keyIdeas": [
+      "Nine Core Upanishads in One Volume: Covers the philosophical heart of Vedanta, from Katha's Nachiketa–Yama dialogue on death to Mandukya's analysis of waking, dreaming, deep sleep, and Turiya.",
+      "Shankaracharya's Advaita Lens: Explains Atman–Brahman non-duality (Tat Tvam Asi / Ayam Atma Brahma) without losing Sanskrit precision.",
+      "Ethical & Meditative Grounding: Balances high metaphysics with Taittiriya's 'Speak the truth, practice Dharma' convocation address."
+    ],
+    "bestFor": "Beginners and Hindi readers wanting the most trusted, all-in-one Gita Press introduction (Code 66) to the principal Upanishads.",
+    "skipIf": "You are looking for the two longest Upanishads (Brihadaranyaka and Chandogya—Gita Press publishes those as separate volumes)."
+  },
+  {
+    "id": "brihadaranyaka-upanishad-gita-press",
+    "title": "Brihadaranyaka Upanishad: Shankarabhashya Sahit (Gita Press — Code 577)",
+    "author": "Sage Yajnavalkya / Adi Shankaracharya (Gita Press — Code 577)",
+    "year": 1995,
+    "cover": "covers/brihadaranyaka-upanishad.jpg",
+    "coverColor": "#cc5a24",
+    "category": "Philosophy",
+    "difficulty": "Dense",
+    "style": "Sanskrit + Hindi Shankarabhashya",
+    "readingTime": "20–28 hours",
+    "pages": 460,
+    "publicDomain": false,
+    "tags": ["upanishads", "brihadaranyaka", "vedanta", "advaita", "shankaracharya", "yajnavalkya", "gita-press", "non-duality", "hindi", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Brihadaranyaka+Upanishad+Code+577+Gita+Press+Gorakhpur",
+    "coreThesis": "The largest and most philosophically towering Upanishad—immortalizing Sage Yajnavalkya's dialogues with Maitreyi and Gargi, the Neti-Neti ('Not this, not this') method of inquiry, and Adi Shankaracharya's monumental Advaita commentary.",
+    "questions": [
+      "Where do the famous 'Neti Neti' teaching and Yajnavalkya–Maitreyi dialogue appear?",
+      "Which Upanishad is considered the deepest philosophical text of Advaita Vedanta?"
+    ],
+    "keyIdeas": [
+      "Yajnavalkya & Maitreyi: Explores why all earthly love is ultimately rooted in the Self (Atman), and why wealth cannot buy immortality.",
+      "Neti, Neti (Not This, Not This): Demonstrates how the Absolute cannot be boxed into any limited concept, name, or form.",
+      "Shankaracharya's Masterpiece Commentary: Unpacks every logical objection and counter-argument with rigorous Vedantic clarity."
+    ],
+    "bestFor": "Serious Vedanta students ready for Adi Shankaracharya's deep commentary on the greatest of the Upanishads.",
+    "skipIf": "You are brand new to the Upanishads—start with Ishadi Nau Upanishad (Code 66) first before tackling Brihadaranyaka."
+  },
+  {
+    "id": "upanishad-prakash-satyavrata-siddhantalankar",
+    "title": "Upanishad Prakash: 11 Mukhya Upanishads (Vijaykumar Govindram Hasanand)",
+    "author": "Acharya Satyavrata Siddhantalankar (Vijaykumar Govindram Hasanand)",
+    "year": 1990,
+    "cover": "covers/upanishad-prakash.jpg",
+    "coverColor": "#59544b",
+    "category": "Philosophy",
+    "difficulty": "Beginner",
+    "style": "Analytical Hindi Commentary",
+    "readingTime": "14–18 hours",
+    "pages": 526,
+    "publicDomain": false,
+    "tags": ["upanishads", "vedanta", "dayananda-tradition", "philosophy", "ethics", "mindset", "hindi", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Upanishad+Prakash+Satyavrat+Siddhantalankar",
+    "coreThesis": "A lucid, rational, and life-affirming Hindi exposition of all eleven Mukhya (Principal) Upanishads—reading them through the Vedic-ethical lens of Arya Samaj rather than world-negating renunciation.",
+    "questions": [
+      "Is there a rational, practical Hindi commentary on the 11 main Upanishads?",
+      "How does the Arya Samaj / Vedic interpretation of the Upanishads differ from Shankara's Advaita?"
+    ],
+    "keyIdeas": [
+      "All 11 Principal Upanishads Together: Includes Brihadaranyaka and Chandogya selections alongside Isha, Kena, Katha, Prashna, Mundaka, Mandukya, Taittiriya, Aitareya, and Shvetashvatara.",
+      "Active Karma & Ethical Living: Emphasizes disciplined action, character, and social responsibility alongside spiritual realization.",
+      "Accessible Modern Hindi: Written in crisp, analytical prose free of overly technical scholastic jargon."
+    ],
+    "bestFor": "Modern Hindi readers who want all 11 principal Upanishads explained rationally in one readable volume.",
+    "skipIf": "You specifically want traditional Advaita Shankarabhashya (choose Gita Press Code 66 or Code 577 instead)."
+  },
+  {
+    "id": "dashopanishads-108-upanishads-adyar",
+    "title": "Dashopanishads & 108 Upanishads (Adyar Library Series)",
+    "author": "Sri Upanishad-Brahma-Yogin / Ed. C. Kunhan Raja (Adyar Library)",
+    "year": 1935,
+    "cover": "https://archive.org/services/img/1935-dasopanishads-das-upanishad-vol-1-of-2",
+    "coverColor": "#3c4856",
+    "category": "Philosophy",
+    "difficulty": "Dense",
+    "style": "Classical Sanskrit Commentary (Adyar Edition)",
+    "readingTime": "35–50 hours",
+    "pages": 1190,
+    "publicDomain": true,
+    "tags": ["upanishads", "108-upanishads", "vedanta", "advaita", "adyar-library", "sanskrit-studies", "yoga", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Upanishad+Brahma+Yogin+Adyar+Library",
+    "coreThesis": "The landmark Adyar Library critical edition preserving Sri Upanishad-Brahma-Yogin's complete Advaita commentary across the Dashopanishads and the wider 108-Upanishad canon (including Yoga, Sannyasa, Shaiva, and Vaishnava Upanishads).",
+    "questions": [
+      "Who wrote a single unified commentary on all 108 Upanishads?",
+      "Where can I find the classical Adyar Library edition of the 108 Upanishads?"
+    ],
+    "keyIdeas": [
+      "The Only Complete 108-Upanishad Commentary: Sri Upanishad-Brahma-Yogin is uniquely revered for commenting on the entire Muktika canon of 108 Upanishads.",
+      "Beyond the Principal Ten: Connects the major philosophical Upanishads with the Yoga, Nadabindu, and Sannyasa Upanishads.",
+      "Critical Adyar Scholarship: Edited by Prof. C. Kunhan Raja and the Pandits of the Adyar Library with clean Sanskrit apparatus."
+    ],
+    "bestFor": "Sanskrit scholars, researchers, and advanced Vedanta/Yoga students exploring beyond the main 10 Upanishads.",
+    "skipIf": "You don't read Sanskrit and want a beginner Hindi or English translation (start with Ishadi Nau Upanishad or Upanishad Prakash)."
   }
 ]
