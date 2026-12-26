@@ -1622,5 +1622,117 @@
     ],
     "bestFor": "Hindi readers curious about the complete Kalki Avatar narrative and Hindu end-of-yuga eschatology.",
     "skipIf": "You are strictly looking for one of the 18 classical Mahapuranas—Kalki Purana is a later Upapurana."
+  },
+  {
+    "id": "nyaya-vaisheshika-darshana-shriram-sharma",
+    "title": "Nyaya Evam Vaisheshika Darshana (Yug Nirman Yojana, Mathura)",
+    "author": "Gautama & Kanada / Ed. Pt. Shriram Sharma Acharya (Yug Nirman Yojana)",
+    "year": 2000,
+    "cover": "covers/nyaya-vaisheshika-darshana.jpg",
+    "coverColor": "#1c1f24",
+    "category": "Philosophy",
+    "difficulty": "Intermediate",
+    "style": "Shad-Darshana (Sanskrit + Hindi)",
+    "readingTime": "10–14 hours",
+    "pages": 412,
+    "publicDomain": false,
+    "tags": ["shad-darshana", "nyaya", "vaisheshika", "logic", "philosophy", "epistemology", "hindi", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Nyaya+Vaisheshika+Darshan+Shriram+Sharma+Acharya",
+    "coreThesis": "Unites two sister orthodox schools of Indian philosophy—Gautama's Nyaya (logic, debate, and valid means of knowledge) and Kanada's Vaisheshika (atomic realism and the seven categories of existence)—with lucid Hindi commentary.",
+    "questions": [
+      "Which Indian philosophical schools focus on logic, valid reasoning, and atomic reality?",
+      "Where can I study Nyaya and Vaisheshika Darshanas together in Hindi?"
+    ],
+    "keyIdeas": [
+      "Four Pramanas of Nyaya: Examines perception (Pratyaksha), inference (Anumana), comparison (Upamana), and reliable testimony (Shabda) to cut through false belief.",
+      "Vaisheshika's Padarthas & Paramanu: Analyzes substance, quality, action, and eternal atoms (Paramanu) long before modern physics.",
+      "Liberation Through Clarity: Shows how removing logical error and ignorance frees the mind from suffering."
+    ],
+    "bestFor": "Hindi readers wanting an approachable, combined edition of India's logic and natural-philosophy Darshanas.",
+    "skipIf": "You want advanced medieval Navya-Nyaya technical debates or an English academic commentary."
+  },
+  {
+    "id": "sankhya-yoga-darshana-shriram-sharma",
+    "title": "Sankhya Evam Yoga Darshan (Yug Nirman Yojana, Mathura)",
+    "author": "Kapila & Patanjali / Ed. Pt. Shriram Sharma Acharya (Yug Nirman Yojana)",
+    "year": 2000,
+    "cover": "covers/sankhya-yoga-darshana.jpg",
+    "coverColor": "#1c1f24",
+    "category": "Philosophy",
+    "difficulty": "Intermediate",
+    "style": "Shad-Darshana (Sanskrit + Hindi)",
+    "readingTime": "8–12 hours",
+    "pages": 314,
+    "publicDomain": false,
+    "tags": ["shad-darshana", "sankhya", "yoga", "purusha-prakriti", "consciousness", "philosophy", "hindi", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Sankhya+Yoga+Darshan+Shriram+Sharma+Acharya",
+    "coreThesis": "Pairs Sage Kapila's Sankhya (the analytical map of 25 cosmic principles, Purusha, Prakriti, and the three Gunas) with Patanjali's Yoga (the practical mental discipline to experience that freedom directly).",
+    "questions": [
+      "How do Sankhya and Yoga philosophies fit together in the Shad-Darshanas?",
+      "Where can I learn Purusha, Prakriti, and the 25 Tattvas in clear Hindi?"
+    ],
+    "keyIdeas": [
+      "Purusha & Prakriti: Distinguishes silent witness consciousness (Purusha) from ever-changing mind, emotion, and matter (Prakriti).",
+      "Three Gunas (Sattva, Rajas, Tamas): Explains how clarity, restlessness, and inertia govern human mood and behavior.",
+      "Theory + Practice Together: Treats Sankhya as the map and Ashtanga Yoga as the lived method."
+    ],
+    "bestFor": "Hindi readers wanting the philosophical theory of Sankhya paired directly with Patanjali's Yoga Sutras in one clean volume.",
+    "skipIf": "You want Vyasa's exhaustive multi-hundred-page English sub-commentary (choose Swami Veda Bharati's Yoga Sutras instead)."
+  },
+  {
+    "id": "bhagavad-gita-radhakrishnan",
+    "title": "The Bhagavadgita (HarperCollins / Dr. S. Radhakrishnan)",
+    "author": "Sage Vedavyasa / Tr. Dr. S. Radhakrishnan (HarperCollins)",
+    "year": 1948,
+    "cover": "https://archive.org/services/img/the-bhagavad-gita-s-radhakrishnan",
+    "coverColor": "#2a3b4c",
+    "category": "Philosophy",
+    "difficulty": "Intermediate",
+    "style": "Sanskrit Transliteration + English Commentary",
+    "readingTime": "10–14 hours",
+    "pages": 388,
+    "publicDomain": false,
+    "tags": ["bhagavad-gita", "philosophy", "vedanta", "karma-yoga", "bhakti", "ethics", "decision-making", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Bhagavadgita+S+Radhakrishnan+HarperCollins",
+    "coreThesis": "Dr. Sarvepalli Radhakrishnan's classic 20th-century philosophical edition—pairing Romanized Sanskrit and clear English with comparative insights bridging Advaita, Western philosophy, Karma Yoga, and moral action.",
+    "questions": [
+      "What is the best English philosophical edition of the Bhagavad Gita for modern thinkers?",
+      "How does Radhakrishnan's Bhagavadgita compare to sectarian commentaries?"
+    ],
+    "keyIdeas": [
+      "70-Page Introductory Essay: Frames the Gita's metaphysics, ethics, and synthesis of Jnana, Bhakti, and Karma Yoga.",
+      "Universal Philosophical Lens: Draws thoughtful parallels with Plato, Kant, and classical Vedanta without losing the Gita's Indian roots.",
+      "Verse-by-Verse Clarity: Includes Romanized Sanskrit, crisp English translation, and concise notes."
+    ],
+    "bestFor": "English readers, students, and philosophers who want an intellectually rigorous, non-dogmatic edition of the Bhagavad Gita.",
+    "skipIf": "You want a strictly devotional Gaudiya or traditional Gita Press Hindi commentary (try Sadhak Sanjeevani or Abhinavagupta's Gitartha Samgraha)."
+  },
+  {
+    "id": "bhagavad-gita-abhinavagupta-indica",
+    "title": "Abhinavagupta's Commentary on the Bhagavad Gita: Gitartha Samgraha (Indica Books)",
+    "author": "Abhinavagupta / Tr. Boris Marjanovic (Indica Books)",
+    "year": 2002,
+    "cover": "covers/bhagavad-gita-abhinavagupta.jpg",
+    "coverColor": "#8c7a3b",
+    "category": "Philosophy",
+    "difficulty": "Dense",
+    "style": "Kashmir Shaivism Commentary (English + Sanskrit)",
+    "readingTime": "10–14 hours",
+    "pages": 376,
+    "publicDomain": false,
+    "tags": ["bhagavad-gita", "kashmir-shaivism", "abhinavagupta", "non-duality", "consciousness", "philosophy", "indica-books", "classics"],
+    "buyUrl": "https://www.amazon.in/s?k=Abhinavagupta+Commentary+Bhagavad+Gita+Boris+Marjanovic",
+    "coreThesis": "The rare, illuminating Kashmir Shaiva reading of the Bhagavad Gita by 10th-century polymath Abhinavagupta—showing how Krishna's call to act without anxiety flows from non-dual recognition of dynamic Consciousness (Spanda).",
+    "questions": [
+      "How did Kashmir Shaivism (Abhinavagupta) interpret the Bhagavad Gita differently from Shankara?",
+      "Which book explores Abhinavagupta's Gitartha Samgraha in English?"
+    ],
+    "keyIdeas": [
+      "Non-Dual Action in the World: Rejects world-negation—showing that true renunciation means acting freely inside life without ego-clinging.",
+      "Kashmir Recension Variants: Preserves unique Kashmir Gita verse readings alongside Abhinavagupta's sharp, poetic insights.",
+      "Companion to Siva Sutras: Connects Krishna's teachings directly with Trika Shaivism's psychology of freedom."
+    ],
+    "bestFor": "Readers who already know the Bhagavad Gita and want one of India's most original non-dual commentaries.",
+    "skipIf": "This is your very first time reading the Bhagavad Gita—read Radhakrishnan or Eknath Easwaran first."
   }
 ]
